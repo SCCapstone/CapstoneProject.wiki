@@ -1,11 +1,15 @@
+**_Update_**
+
 Determine a time for team meetings that is agreeable to everyone on the team.
 
-**Update**
+**Meetings on Sundays at 19:00 and Tuesdays at 19:30.**
 
 Choose your chat service: slack, teams, google chat, discord, etc. Important discussions should be recorded in your GitHub Issues, for example: which backend should we use? The online chat is for more informal or organizational discussions: should we meet next Thursday?
 
-Microsoft Teams for chat service. **Update if needed**
+**Microsoft Teams for chat service.** _Update if needed_
 
 Establish a minimum frequency for message checking. Namely, everyone should check their messages at least once a day. This means that if you ask someone else a question they will reply within 24 hours.
 
-**Update**
+**All team members will respond to messages within 24 hours.**
+
+**_Update_**
