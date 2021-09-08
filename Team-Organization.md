@@ -2,7 +2,7 @@
 
 Determine a time for team meetings that is agreeable to everyone on the team.
 
-**Meetings on Sundays at 19:00 and Tuesdays at 19:30.**
+**Meetings on Sundays at 19:00 and Tuesdays at 19:00.**
 
 Choose your chat service: slack, teams, google chat, discord, etc. Important discussions should be recorded in your GitHub Issues, for example: which backend should we use? The online chat is for more informal or organizational discussions: should we meet next Thursday?
 
@@ -12,4 +12,4 @@ Establish a minimum frequency for message checking. Namely, everyone should chec
 
 **All team members will respond to messages within 24 hours.**
 
-**_Update_**
+**_Update 2021-09-07:_** Changed Tuesday meeting time to 19:00.
