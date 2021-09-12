@@ -3,3 +3,4 @@ As Rachel, I want a means of seeing who is or isn't completing their chores with
 As Leah, I want a place that my roommates and I can build shopping lists and/or share recipes we plan to use that week.<br>
 As Olivia, I want a place where I can find all of my roommate's contact and social media information.<br>
 As Sam, I want reminders to pay cable, water, gas, and rent bills. 
+As Johan, I want a calendar showing my roommates' plans so that I know who will be home and when.
