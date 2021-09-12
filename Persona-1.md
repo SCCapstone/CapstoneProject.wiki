@@ -1,3 +1,4 @@
+## Brad Kent
 Eighteen year old Brad is a new freshman at college. He is having his first experience living outside his parent's house and with similarly aged roommates. He is currently going through the process of acclimating to this climate and navigating the typical roommate struggles. 
 Lately chores have begun piling up and nobody seems willing to do them of their own accord. Brad and his roommates have tried simple calendars and communication but can't seem to all get on the same page. 
 
