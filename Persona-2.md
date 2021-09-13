@@ -3,4 +3,4 @@
 
 **Goals:** Beth would like to use a website that will allow her and her roommates to upload their class, work, and extracurriculars so that they will be able to know who is busy or available when. 
 
-<img src="https://github.com/SCCapstone/CapstoneProject/issues/3#issue-994332563" width=25% height=75%>
+<img src="https://www.123rf.com/photo_21172690_asian-student-girl-back-to-school-university-beautiful-woman-holding-books-in-autumn-background-asia.html" width=25% height=75%>
