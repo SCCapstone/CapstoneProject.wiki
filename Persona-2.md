@@ -3,4 +3,4 @@
 
 **Goals:** Beth would like to use a website that will allow her and her roommates to upload their class, work, and extracurriculars so that they will be able to know who is busy or available when. 
 
-<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fthumbs.dreamstime.com%2Fb%2Fmale-college-student-campus-5949490.jpg&f=1&nofb=1" width=50% height=50%>
+<img src="https://previews.123rf.com/images/maridav/maridav1307/maridav130700489/21172690-asian-student-girl-back-to-school-university-beautiful-woman-holding-books-in-autumn-background-asia.jpg" width=50% height=50%>
