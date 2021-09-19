@@ -9,5 +9,4 @@ Created the Persona 1 wiki page and populated it with the persona of Brad and hi
 
 **September 19, 2021 19:14**
 
-Built a rough framework for my assigned page. I am building the contacts page. Decided to default the navigational menu to the top bar of our pages.
-Plan for Tuesday to have selected a few color palettes each and compare rough pages and combine for cohesion. 
+Built a rough framework for my assigned page and discussed it with the group. I am building the contacts page. Decided to default the navigational menu to the top bar of our pages. Plan for Tuesday to have selected a few color palettes each and compare rough pages and combine for cohesion. I edited project description wiki to include our chosen technologies for how we will create and run the project. 
