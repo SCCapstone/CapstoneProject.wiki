@@ -6,3 +6,8 @@ Started personal log. Talked about ideas and interests for the project. Decided 
 
 We split up that I would do a persona and at least 3 user stories which I completed today.
 Created the Persona 1 wiki page and populated it with the persona of Brad and his goals. I also completed my 3 user stories.
+
+**September 19, 2021 19:14**
+
+Built a rough framework for my assigned page. I am building the contacts page. Decided to default the navigational menu to the top bar of our pages.
+Plan for Tuesday to have selected a few color palettes each and compare rough pages and combine for cohesion. 
