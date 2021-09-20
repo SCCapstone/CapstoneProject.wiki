@@ -1,3 +1,6 @@
+## **September 19th**
+Today, we had a short meeting to discuss our progress with creating the different screens we had delegated. I was assigned the Calendar page, so I showed my initial draft and discussed with my group to determine what we did and did not like. We also talked about our color scheme and decided to all make color pallets before our next meeting so that we can determine what colors we like best. Finally, we decided that we would host our website on GitHub, at least for the beginning portion.  
+
 ## **September 12th**
 Today, we met online to discuss the Personas and User Stories deliverables. Earlier in the week, during the Tuesday meeting, we had split up the deliverables so that everyone would have work to do. My contribution to the assignment was to add one User Story and one Persona. 
 
