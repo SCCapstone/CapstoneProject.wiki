@@ -1,3 +1,7 @@
+Designed Shopping page.
+
+**_Edited: 2021-09-26 @ 16:32_**
+
 Nothing this week. Will draw up rough design for Grocery/Shopping page tomorrow.
 
 **_Edited: 2021-09-19 @ 19:10_**
