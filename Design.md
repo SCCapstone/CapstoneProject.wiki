@@ -1,3 +1,6 @@
+Create An Account: 
+https://github.com/SCCapstone/CapstoneProject/issues/9#issue-1007541659
+
 To fill in 
 
 Discussion Page:
