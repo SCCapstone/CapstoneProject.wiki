@@ -9,4 +9,8 @@ Created the Persona 1 wiki page and populated it with the persona of Brad and hi
 
 **September 19, 2021 19:14**
 
-Built a rough framework for my assigned page and discussed it with the group. I am building the contacts page. Decided to default the navigational menu to the top bar of our pages. Plan for Tuesday to have selected a few color palettes each and compare rough pages and combine for cohesion. I edited project description wiki to include our chosen technologies for how we will create and run the project. 
+Built a rough framework for my assigned page and discussed it with the group. I am building the contacts page. Decided to default the navigational menu to the top bar of our pages. Plan for Tuesday to have selected a few color palettes each and compare rough pages and combine for cohesion. I edited project description wiki to include our chosen technologies for how we will create and run the project.
+
+**September 26, 2021 22:05**
+
+I uploaded my edited and text annotated page design for the Contacts page. We made the page designs in a group Figma project and the images are screenshots. I also created an images folder to host screenshots on github for the group. I also edited the technologies section of the project description to reflect current research topics and planned technologies. 
