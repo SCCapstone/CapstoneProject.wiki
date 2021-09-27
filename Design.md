@@ -18,6 +18,15 @@ Contacts Page:
 
 ![Contacts Page Screenshot](https://github.com/SCCapstone/CapstoneProject/blob/7b6fe0978627dc39b0b59e0b5a73480e8f8ac004/images/ContactsPageFinal.PNG)
 
+Settings -- Personal Information
+![Settings - Personal Page](https://user-images.githubusercontent.com/60122050/134840897-2052f593-cd37-4a80-bf98-3556450091eb.png)
+
+Settings - Social Media Information
+![Settings - Social Page](https://user-images.githubusercontent.com/60122050/134840808-abfebc36-6309-4c92-9df3-21ea41283f89.png)
+
+Settings -- Emergency Contact Information
+![Settings - Emergency Page](https://user-images.githubusercontent.com/60122050/134840889-5ac8bd03-5915-443e-a989-bc5a9156a4fa.png)
+
 Settings -- Housing Information:
 
 ![Screen Shot 2021-09-26 at 7 54 04 PM](https://user-images.githubusercontent.com/59971643/134828706-93311782-0c2f-4318-9cdd-ff639a74f141.png)
