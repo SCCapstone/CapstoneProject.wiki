@@ -1,6 +1,6 @@
 **Sept 26, 2021**
 
-This week went hand-in-hand with last. Worked on a draft of the Home Page on Figma. Tuesday the group met to determine color scheme and layout of pages to create a cohesive application. Walked away from that meeting and create a final draft of the Home Page that aligned with the characteristics we discussed. Finished my page Tuesday night. Thursday, Camryn and I decided to add three more pages: a sign in, sign up, and settings page. I created the Sign In and Sign Up page on Thursday and made it cohesive with other pages. Set a due date to have pages done in Figma by Friday night so that in our Sunday meeting we will just finalize our submission and look towards next week's deliverables.
+This week went hand-in-hand with last. Worked on a draft of the Home Page on Figma. Tuesday the group met to determine color scheme and layout of pages to create a cohesive application. Walked away from that meeting and create a final draft of the Home Page that aligned with the characteristics we discussed. Finished my page Tuesday night. Thursday, Camryn and I decided to add three more pages: a sign in, sign up, and settings page. I created the Sign In page, Sign Up page, and helped Camryn with the Settings pages on Thursday and made it cohesive with other pages. Set a due date to have pages done in Figma by Friday night so that in our Sunday meeting we will just finalize our submission and look towards next week's deliverables.
 
 **Sept 19, 2021**
 
