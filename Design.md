@@ -15,19 +15,27 @@ Calendar Page:
 ![Calendar Page](https://user-images.githubusercontent.com/60122050/134840697-25d5f35b-2d51-44f1-8b15-68e5d8b478cb.png)
 
 Grocery Page:
+
 ![Grocery Page](https://user-images.githubusercontent.com/60122050/134843409-5647699e-b076-436d-a717-cf9269ab78bf.png)
 
+Chat Page:
+
+![Chat Page](https://user-images.githubusercontent.com/60122050/134843745-68b7ad59-9f8f-44a6-a547-9101dc35a5fd.png)
+ 
 Contacts Page:
 
 ![Contacts Page Screenshot](https://github.com/SCCapstone/CapstoneProject/blob/7b6fe0978627dc39b0b59e0b5a73480e8f8ac004/images/ContactsPageFinal.PNG)
 
 Settings -- Personal Information
+
 ![Settings - Personal Page](https://user-images.githubusercontent.com/60122050/134840897-2052f593-cd37-4a80-bf98-3556450091eb.png)
 
 Settings - Social Media Information
+
 ![Settings - Social Page](https://user-images.githubusercontent.com/60122050/134840808-abfebc36-6309-4c92-9df3-21ea41283f89.png)
 
 Settings -- Emergency Contact Information
+
 ![Settings - Emergency Page](https://user-images.githubusercontent.com/60122050/134840889-5ac8bd03-5915-443e-a989-bc5a9156a4fa.png)
 
 Settings -- Housing Information:
