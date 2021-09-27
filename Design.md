@@ -14,6 +14,9 @@ Calendar Page:
 
 ![Calendar Page](https://user-images.githubusercontent.com/60122050/134840697-25d5f35b-2d51-44f1-8b15-68e5d8b478cb.png)
 
+Grocery Page:
+![Grocery Page](https://user-images.githubusercontent.com/60122050/134843409-5647699e-b076-436d-a717-cf9269ab78bf.png)
+
 Contacts Page:
 
 ![Contacts Page Screenshot](https://github.com/SCCapstone/CapstoneProject/blob/7b6fe0978627dc39b0b59e0b5a73480e8f8ac004/images/ContactsPageFinal.PNG)
