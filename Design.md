@@ -18,6 +18,17 @@ Settings -- Roommates Information:
 
 ![Screen Shot 2021-09-26 at 7 54 14 PM](https://user-images.githubusercontent.com/59971643/134828710-1907dd55-402a-4daf-896e-6f481184b335.png)
 
+Colors Used: 
+Background color: E6ECEF
+Nav bar current page color value: 698384
+Main text: 000000
+User 1 color: 3C7AF1 at 20%
+User 2 color: DDE3CA at 85%
+User 3 color: EFD8FD at 65%
+User 4 color: E09E94 at 65%
+
+Color Palette:
+PUT LINK TO SCREENSHOT HERE
 
 
 To fill in 
