@@ -4,7 +4,10 @@ This week went hand-in-hand with last. Worked on a draft of the Home Page on Fig
 
 Thursday, Camryn and I decided to add three more pages: a sign in, sign up, and settings page. I created the Sign In page, Sign Up page, and helped Camryn with the Settings pages on Thursday and made it cohesive with other pages. Set a due date to have pages done in Figma by Friday night so that in our Sunday meeting we will just finalize our submission and look towards next week's deliverables. 
 
-Sunday night we met as a group and looked over the pages to make sure they were cohesive and decided the order in which the pages would be embedded. We assigned pages to upload. Lauren -- Sign in, Sign Up, Settings Information, Settings Roommates, Homepage. Nico -- Contacts. Camryn -- Settings Personal, Settings Socials, Settings Emergency, Calendar. Roscoe -- Chat. Colin -- Grocery. I embedded my final pictures of the pages and added the colors used on each page (colors correlate with those found on Figma). 
+Sunday night we met as a group and looked over the pages to make sure they were cohesive and decided the order in which the pages would be embedded. I embedded my final pictures of the pages and added the colors used on each page (colors correlate with those found on Figma).
+
+We assigned pages to upload as follows:
+Lauren -- Sign in, Sign Up, Settings Information, Settings Roommates, Homepage. Nico -- Contacts. Camryn -- Settings Personal, Settings Socials, Settings Emergency, Calendar. Roscoe -- Chat. Colin -- Grocery.  
 
 **Sept 19, 2021**
 
