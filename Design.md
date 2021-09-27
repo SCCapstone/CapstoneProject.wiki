@@ -10,6 +10,10 @@ Home Page:
 
 ![Screen Shot 2021-09-26 at 7 54 28 PM](https://user-images.githubusercontent.com/59971643/134828713-a9f8b88e-65b0-43ef-8526-c387ebd63fac.png)
 
+Contacts Page:
+
+![Contacts Page Screenshot](https://github.com/SCCapstone/CapstoneProject/blob/7b6fe0978627dc39b0b59e0b5a73480e8f8ac004/images/ContactsPageFinal.PNG)
+
 Settings -- Housing Information:
 
 ![Screen Shot 2021-09-26 at 7 54 04 PM](https://user-images.githubusercontent.com/59971643/134828706-93311782-0c2f-4318-9cdd-ff639a74f141.png)
