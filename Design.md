@@ -69,8 +69,3 @@ Color Palettes:
 ![Palette 3](https://user-images.githubusercontent.com/60122050/134842003-37305c3c-0cdb-4faf-bb5f-f629edf9e6ad.png)
 ![Palette 4](https://user-images.githubusercontent.com/60122050/134842014-dcee9211-2fa0-4100-be2b-9eb8d49d301f.png)
 ![Palette 5](https://user-images.githubusercontent.com/60122050/134842028-884bcb69-f826-4d4b-b873-fbe97ee5e047.png)
-
-To fill in 
-
-Discussion Page:
-https://photos.google.com/album/AF1QipMEuDuzelLFKIZ1vse9tfRCX3oCAEHh4BmPIk2b/photo/AF1QipOaS3wNG74Xf3dCexKR6ZfUbTb5NCoFEZOEOtXE
