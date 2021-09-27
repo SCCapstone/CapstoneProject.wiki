@@ -1,3 +1,8 @@
+## **September 26th**
+Today, we had a meeting to finalize our design for the screens. We ensured that everybody had followed the main color scheme and used consistent design throughout their pages. Once we finished the meeting, we were each assigned the task of screenshotting and adding information to the pictures for our respective screens. 
+
+Earlier in the week, Lauren and I decided to add a few additional pages, so we showed the group the pages we had added and talked about why we added them. We also decided to include screen shots of the color palettes we used when designing the wireframes. 
+
 ## **September 19th**
 Today, we had a short meeting to discuss our progress with creating the different screens we had delegated. I was assigned the Calendar page, so I showed my initial draft and discussed with my group to determine what we did and did not like. We also talked about our color scheme and decided to all make color pallets before our next meeting so that we can determine what colors we like best. Finally, we decided that we would host our website on GitHub, at least for the beginning portion.  
 
