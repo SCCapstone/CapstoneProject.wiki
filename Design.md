@@ -10,6 +10,9 @@ Home Page:
 
 ![Screen Shot 2021-09-26 at 7 54 28 PM](https://user-images.githubusercontent.com/59971643/134828713-a9f8b88e-65b0-43ef-8526-c387ebd63fac.png)
 
+Calendar Page:
+![Calendar Page](https://user-images.githubusercontent.com/60122050/134840697-25d5f35b-2d51-44f1-8b15-68e5d8b478cb.png)
+
 Contacts Page:
 
 ![Contacts Page Screenshot](https://github.com/SCCapstone/CapstoneProject/blob/7b6fe0978627dc39b0b59e0b5a73480e8f8ac004/images/ContactsPageFinal.PNG)
