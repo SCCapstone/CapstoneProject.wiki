@@ -15,4 +15,8 @@
 **_Contact Page_**<br>
 1.
 **_Settings Page_**<br>
-1.
+1. User can enter the email addresses of each other resident so as to explicitly define who may access the household's page.
+2. User can select a profile picture (.png) for themselves that will be visible to the other residents on the Contact page.
+3. User can enter their name, phone number, and social media information that will be visible to the other residents on the Contact page.
+4. User can enter emergency contact information that will be visible to the other residents on the Contact page.
+5. User can enter housing-related information e.g. leasing office contact info that will be visible on the Contact page.
