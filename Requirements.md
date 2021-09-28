@@ -1,6 +1,6 @@
-**_Home Page_**
-1.
-**_Calendar Page_**
-**_Shopping Page_**
-**_Discussion Page_**
-**_Settings Page_**
+**_Home Page_**<br>
+1.<br>
+**_Calendar Page_**<br>
+**_Shopping Page_**<br>
+**_Discussion Page_**<br>
+**_Settings Page_**<br>
