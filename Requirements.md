@@ -1,15 +1,15 @@
-**_Login Page_**<br>
-<a/>**_Home Page_**<br>
-<a/>**_Calendar Page_**<br>
-<a/>**_Shopping Page_**<br>
+### **Login Page**
+### **Home Page**
+### **_Calendar Page_**
+### **_Shopping Page_**
 1. User can enter items into the shopping list.
 2. User can select urgency for each item, either from a list of presets (high, medium, low) or by entering a date.
 3. Random resident will be selected from those not already assigned to an item, or user can select a specific person.
 4. User can view either a table of items to be obtained or items already obtained.
 5. User can check items off of the list after they have been obtained. Table will be updated automatically based on selected view.<br>
-**_Discussion Page_**<br>
-**_Contact Page_**<br>
-**_Settings Page_**<br>
+### **_Discussion Page_**
+### **_Contact Page_**
+### **_Settings Page_**
 1. User can enter the email addresses of each other resident so as to explicitly define who may access the household's page.
 2. User can select a profile picture (.png) for themselves that will be visible to the other residents on the Contact page.
 3. User can enter their name, phone number, and social media information that will be visible to the other residents on the Contact page.
