@@ -8,6 +8,11 @@
 4. User can view either a table of items to be obtained or items already obtained.
 5. User can check items off of the list after they have been obtained. Table will be updated automatically based on selected view.<br>
 ### **Discussion Page**
+1. User can post anonymous messages to all members of the household
+2. User can send private direct messages to any roommate of choice
+3. User can tag any specific roommate in any general messages to the household
+4. User can block messages from specific roommates or silence notifications from the chat interface as a whole
+5. User can easily tell which messages concern which roommates based on a color-coding system
 ### **Contact Page**
 ### **Settings Page**
 1. User can enter the email addresses of each other resident so as to explicitly define who may access the household's page.
