@@ -1,3 +1,7 @@
+Wrote requirements for Shopping and Settings pages.
+
+**_Edited: 2021-10-03 @ 22:40_**
+
 Designed Shopping page.
 
 **_Edited: 2021-09-26 @ 16:32_**
