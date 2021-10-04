@@ -1,3 +1,6 @@
+## **October 4th**
+Our group met again for our weekly Sunday catch-up and discuss our progress with the weekly milestones. We are almost done with the Requirements and are making progress with the Research milestone. I will be focusing on HTML coding for the research project. We decided to do a more in-depth check-in during our Tuesday meeting to show more of the progress. 
+
 ## **September 26th**
 Today, we had a meeting to finalize our design for the screens. We ensured that everybody had followed the main color scheme and used consistent design throughout their pages. Once we finished the meeting, we were each assigned the task of screenshotting and adding information to the pictures for our respective screens. 
 
