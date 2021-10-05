@@ -10,6 +10,11 @@
 5. User can see top events per roommate
 6. User can see House alerts 
 ### **Calendar Page**
+1. User can add class, work, clubs, and appointments to their calendar. 
+2. User can add alerts for the week as reminders. 
+3. User can toggle the week view to see things from previous weeks or for future weeks. 
+4. User can add notes for the day under the calendar. 
+5. User can view the calendar for other roommates. 
 ### **Shopping Page**
 1. User can enter items into the shopping list.
 2. User can select urgency for each item, either from a list of presets (high, medium, low) or by entering a date.
