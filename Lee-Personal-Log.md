@@ -1,4 +1,5 @@
 **Oct 3, 2021**
+
 Didn't do much. Met on Sunday and Tuesday with my group. Plan on working through Research and Requirements this week.
 
 **Sept 26, 2021**
