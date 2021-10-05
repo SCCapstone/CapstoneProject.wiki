@@ -1,5 +1,14 @@
 ### **Login Page**
+1. User can log in
+### **Sign up Page**
+1. User can sign up for an account
 ### **Home Page**
+1. User can navigate to Calendar page 
+2. User can navigate to Grocery page
+3. User can navigate to Discussions page
+4. User can navigate to settings page 
+5. User can see top events per roommate
+6. User can see House alerts 
 ### **Calendar Page**
 ### **Shopping Page**
 1. User can enter items into the shopping list.
