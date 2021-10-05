@@ -1,3 +1,6 @@
+**Oct 3, 2021**
+Didn't do much. Met on Sunday and Tuesday with my group. Plan on working through Research and Requirements this week.
+
 **Sept 26, 2021**
 
 This week went hand-in-hand with last. Worked on a draft of the Home Page on Figma. Tuesday the group met to determine color scheme and layout of pages to create a cohesive application. Walked away from that meeting and create a final draft of the Home Page that aligned with the characteristics we discussed. Finished my page Tuesday night. 
