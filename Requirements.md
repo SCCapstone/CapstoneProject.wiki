@@ -1,7 +1,7 @@
 ### **Login Page**
-1. User can log in
+1. User can log in with their email and password
 ### **Sign up Page**
-1. User can sign up for an account
+1. User can sign up for an account using their email and creating a password
 ### **Home Page**
 1. User can navigate to Calendar page 
 2. User can navigate to Grocery page
