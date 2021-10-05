@@ -14,9 +14,7 @@
 4. User can block messages from specific roommates or silence notifications from the chat interface as a whole
 5. User can easily tell which messages concern which roommates based on a color-coding system
 ### **Contact Page**
-1. User can enter their own email address, phone number, emergency contact info, and social media links
-2. User can update and modify the office contact information
-3. User can view other roommates' contact information as well as office contact information
+1. User can view other roommates' contact information as well as office contact information
 ### **Settings Page**
 1. User can enter the email addresses of each other resident so as to explicitly define who may access the household's page.
 2. User can select a profile picture (.png) for themselves that will be visible to the other residents on the Contact page.
