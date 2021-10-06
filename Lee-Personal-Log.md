@@ -1,3 +1,6 @@
+**Oct 10, 2021**
+Met with group on Sunday to touch base. Met Tuesday night to finish Requirements and PoC pages. My goal is to be done with my individual research portion Thursday night. 
+
 **Oct 3, 2021**
 
 Didn't do much. Met on Sunday and Tuesday with my group. Plan on working through Research and Requirements this week.
