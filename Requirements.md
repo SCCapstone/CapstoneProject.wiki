@@ -29,7 +29,7 @@
 3. Random resident will be selected from those not already assigned to an item, or user can select a specific person.
 4. User can view either a table of items to be obtained or items already obtained.
 5. User can check items off of the list after they have been obtained. Table will be updated automatically based on selected view.
-![Shopping Page img](https://user-images.githubusercontent.com/60122050/134843409-5647699e-b076-436d-a717-cf9269ab78bf.png)
+![Calendar Page](https://user-images.githubusercontent.com/60122050/134843409-5647699e-b076-436d-a717-cf9269ab78bf.png)
 
 ### **Discussion Page**
 1. User can post anonymous messages to all members of the household
@@ -40,6 +40,7 @@
 
 ### **Contact Page**
 1. User can view other roommates' contact information as well as office contact information
+![Contacts Page](https://user-images.githubusercontent.com/59876184/136120174-f99107d2-b58b-4f6e-88d1-e6464c9fe21d.jpg)
 
 ### **Settings Page**
 1. User can enter the email addresses of each other resident so as to explicitly define who may access the household's page.
