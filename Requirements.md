@@ -29,7 +29,7 @@
 3. Random resident will be selected from those not already assigned to an item, or user can select a specific person.
 4. User can view either a table of items to be obtained or items already obtained.
 5. User can check items off of the list after they have been obtained. Table will be updated automatically based on selected view.
-![Calendar Page](https://user-images.githubusercontent.com/60122050/134843409-5647699e-b076-436d-a717-cf9269ab78bf.png)
+![Shopping Page img](https://user-images.githubusercontent.com/60122050/134843409-5647699e-b076-436d-a717-cf9269ab78bf.png)
 
 ### **Discussion Page**
 1. User can post anonymous messages to all members of the household
