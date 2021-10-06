@@ -1,9 +1,10 @@
 **Oct 10, 2021**
+
 Met with group on Sunday to touch base. Met Tuesday night to finish Requirements and PoC pages. My goal is to be done with my individual research portion Thursday night. 
 
 **Oct 3, 2021**
 
-Didn't do much. Met on Sunday and Tuesday with my group. Plan on working through Research and Requirements this week.
+Didn't do much. Met on Sunday and Tuesday with my group. Plan on working through Research and Requirements this week. Started on my research looking into HTML, CSS, and JavaScript. Made a demo with HTML, CSS and plan to incorporate JavaScript next week. My demo will welcome the user, ask for user's name, and print it out. 
 
 **Sept 26, 2021**
 
