@@ -8,8 +8,9 @@ The web application will tentatively allow for the following actions:
 * Users will be able to manage shared chore check-lists
 
 **Technologies**
-* HTML, CSS, JS (for main page design and functionality)
-* Project hosted through github for the forseable future
-* Backend and data collection for user info planned to be done through MySQL
-- to be done with potentially Apache and PHP or PHP, Ajax and jQuery. More research must be done on the topic before a decision can be reached.
-- may be temporarily done using js and plaintext text files before transitioning to proper permanent database system
+* Languages: HTML, CSS, JavaScript, PHP?
+* Hosting: Github (or Apache?) for app; Firebase? for MySQL database
+* IDE: VS Code, etc.
+* Libraries: jQuery (Ajax), React?, Backbone?
+* Frameworks: Angular?, Bootstrap?, Vue?, Ember?
+*> _anything with a question mark is totally up in the air for now_
