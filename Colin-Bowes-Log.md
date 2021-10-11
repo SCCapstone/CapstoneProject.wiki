@@ -1,3 +1,7 @@
+Wrote a few of the PoC goals. Re-learned the basics of HTML & CSS.
+
+**_Edited: 2021-10-11 @ 15:48_**
+
 Wrote requirements for Shopping and Settings pages.
 
 **_Edited: 2021-10-03 @ 22:40_**
