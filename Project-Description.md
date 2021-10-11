@@ -13,4 +13,4 @@ The web application will tentatively allow for the following actions:
 * IDE: VS Code, etc.
 * Libraries: jQuery (Ajax), React?, Backbone?
 * Frameworks: Angular?, Bootstrap?, Vue?, Ember?
-*> _anything with a question mark is totally up in the air for now_
+> _anything with a question mark is totally up in the air for now_
