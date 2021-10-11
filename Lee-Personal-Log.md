@@ -1,3 +1,7 @@
+**Oct 17, 2021**
+
+
+
 **Oct 10, 2021**
 
 Met with group on Sunday to touch base. Met Tuesday night to finish Requirements and PoC pages. My goal is to be done with my individual research portion Thursday night. 
