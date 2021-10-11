@@ -13,3 +13,5 @@ Establish a minimum frequency for message checking. Namely, everyone should chec
 **All team members will respond to messages within 24 hours.**
 
 **_Update 2021-09-07:_** Changed Tuesday meeting time to 19:00.
+
+**_Update 2021-10-05:_** Changed Sunday meeting time to 19:30.
