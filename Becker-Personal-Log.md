@@ -14,3 +14,7 @@ Built a rough framework for my assigned page and discussed it with the group. I 
 **September 26, 2021 22:05**
 
 I uploaded my edited and text annotated page design for the Contacts page. We made the page designs in a group Figma project and the images are screenshots. I also created an images folder to host screenshots on github for the group. I also edited the technologies section of the project description to reflect current research topics and planned technologies. 
+
+**October 10, 2021 22:39**
+
+I uploaded my research portion of the project. I worked on using php and xammp with mysql to create a dynamic database that can be added to and drawn from within the webpage. I've created a few smaller iterations of the project but only the basic info one is uploaded because that's the one that contains all the necessary info to use and manipulate for later projects. We communicated and collectively uploaded our requirements info. 
