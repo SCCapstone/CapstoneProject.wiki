@@ -1,3 +1,6 @@
+### **Sitewide**
+1. Deploy webapp to Github.
+
 ### **Login Page**
 1. User can log in with their email and password
 <img width="831" alt="Screen Shot 2021-10-05 at 7 53 35 PM" src="https://user-images.githubusercontent.com/59971643/136119653-329b8ec4-1fc4-4af8-b474-ccc9f803f7cf.png">
