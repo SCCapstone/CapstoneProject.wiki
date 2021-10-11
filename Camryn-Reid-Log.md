@@ -1,3 +1,6 @@
+## **October 10th**
+Our group decided to skip our weekly meeting this week as we had finished the Requirements milestone this past Tuesday and only had to work on the individual Research milestone. For the research milestone, I focused on HTML and CSS and how to use them to create a calendar and a checklist. These are two features that our website will heavily rely on, so I wanted to get a head start in learning how to implement these tools. I am feeling more confident in my HTML and CSS abilities, but am still struggling with JavaScript, so I primarily used open-source code and made it work for my project.  
+
 ## **October 4th**
 Our group met again for our weekly Sunday catch-up and discuss our progress with the weekly milestones. We are almost done with the Requirements and are making progress with the Research milestone. I will be focusing on HTML coding for the research project. We decided to do a more in-depth check-in during our Tuesday meeting to show more of the progress. 
 
