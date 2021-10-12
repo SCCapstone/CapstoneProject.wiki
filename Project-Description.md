@@ -8,9 +8,8 @@ The web application will tentatively allow for the following actions:
 * Users will be able to manage shared chore check-lists
 
 **Technologies**
-* Languages: HTML, CSS, JavaScript, PHP?
-* Hosting: Github (or Apache?) for app; Firebase? for MySQL database
-* IDE: VS Code, etc.
+* Languages: HTML, CSS, JavaScript, PHP
+* Hosting: Firebase for app and SQL database
+* IDE: VS Code, Atom, Notepad++, etc.
 * Libraries: jQuery (Ajax), React?, Backbone?
-* Frameworks: Angular?, Bootstrap?, Vue?, Ember?
-> _anything with a question mark is totally up in the air for now_
+* Frameworks: Angular?, Vue?, Ember?
