@@ -11,5 +11,5 @@ The web application will tentatively allow for the following actions:
 * Languages: HTML, CSS, JavaScript, PHP, MySQL
 * Hosting: Firebase for app and SQL database
 * IDE: Atom
-* Libraries: jQuery (Ajax), React?, Backbone?
+* Libraries:
 * Frameworks: Laravel
