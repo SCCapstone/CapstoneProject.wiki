@@ -8,8 +8,8 @@ The web application will tentatively allow for the following actions:
 * Users will be able to manage shared chore check-lists
 
 **Technologies**
-* Languages: HTML, CSS, JavaScript, PHP, MySQL, Node.js
+* Languages: HTML, CSS, JavaScript, PHP, SQL, Node.js
 * Hosting: Firebase for app and SQL database
 * IDE: Atom
-* Libraries: 
+* Libraries: React, RaisinCSS
 * Frameworks: Laravel
