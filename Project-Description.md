@@ -11,5 +11,5 @@ The web application will tentatively allow for the following actions:
 * Languages: HTML, CSS, JavaScript, PHP, SQL, Node.js
 * Hosting: Firebase for app and SQL database
 * IDE: Atom
-* Libraries: React, RaisinCSS
+* Libraries: React, Raisin.css (Cursor, position, opacity), Pure.css (Forms, info), SemanticUI (User-friendly), Ionic (Headers, buttons)
 * Frameworks: Laravel
