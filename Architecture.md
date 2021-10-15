@@ -85,3 +85,16 @@
     * reminders -> varChar
 
 **List of common queries you expect will be needed. Do any of then need to join tables?**
+> None need to join tables.
+* $user->username = request('username');
+* $contact_info->name = request('name');
+* $contact_info->phone = request('phone');
+* $contact_info->gmail = request('gmail');
+* $contact_info->emergencyPhone = request('emergencyPhone');
+* $contact_info->instagram = request('instagram');
+* $contact_info->snapchat = request('snapchat');
+* $contact_info->venmo = request('venmo');
+* $grocery_list->user = request('user');
+* $grocery_list->food = request('food');
+* $grocery_list->other = request('other');
+* $reminders_list->reminders = request('reminders');
