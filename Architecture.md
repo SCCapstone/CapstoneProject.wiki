@@ -1,5 +1,5 @@
 **List all the languages/frameworks/libraries/services/APIs you plan to use. Explain how they will tie together.**
->This will be a webapp written in HTML, CSS, JavaScript, and PHP, using the Laravel PHP framework and the Blade PHP templating engine, using MySQL for database and authentication.
+>This will be a webapp written in HTML, CSS, JavaScript, JSON, and PHP, using the Laravel PHP framework and the Blade PHP templating engine, using MySQL for database and authentication.
 
 **What package/build manager will you use?**<br>
 >We will use Composer and npm.<br>
@@ -30,6 +30,7 @@
 >It will be a traditional webapp.
 
 **List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.**
+* [/](https://user-images.githubusercontent.com/59971643/134828713-a9f8b88e-65b0-43ef-8526-c387ebd63fac.png)
 * /contacts
 * /settings
 * /settings/profile
@@ -37,10 +38,10 @@
 * /settings/info
 * /settings/invite
 * /settings/social
-* /sign-in
+* [/sign-in](https://user-images.githubusercontent.com/59971643/134828703-f799896e-ba75-40ce-9dbc-39a6bc20fb33.png)
 * [/sign-in/sign-up](https://user-images.githubusercontent.com/59971643/134828689-05dddaaf-42c4-4a25-a76c-851b571340b6.png)
 * /shopping
-* /calendar
+* [/calendar](https://user-images.githubusercontent.com/60122050/134840697-25d5f35b-2d51-44f1-8b15-68e5d8b478cb.png)
 * /chat
 
 **If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.**
