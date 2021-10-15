@@ -3,18 +3,18 @@
 **What package/build manager will you use? **
 > We will use Composer and npm.
 **List what each person will work on.**
-`* Sign-in:`
-`* Create account:`
-`* Contacts:`
-`* Settings - Profile:`
-`* Settings - Emergency:`
-`* Settings - Info:`
-`* Settings - Invite:`
-`* Settings - Social:`
-`* Calendar:`
-`* Chat:`
-`* Home:`
-`* Shopping:`
+* Sign-in:
+* Create account:
+* Contacts:
+* Settings - Profile:
+* Settings - Emergency:
+* Settings - Info:
+* Settings - Invite:
+* Settings - Social:
+* Calendar:
+* Chat:
+* Home:
+* Shopping:  
 **Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.**
 **Make sure the wiki page is easy to read.**
 **Deployment: How will you deploy? Which hosting provider(s)? Automation? Scripts?**
