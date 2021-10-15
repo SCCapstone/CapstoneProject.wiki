@@ -1,11 +1,22 @@
-* List all the languages/frameworks/libraries/services/APIs you plan to use. Explain how they will tie together.
-> This will be a webapp written in HTML, CSS, JavaScript, PHP, and MySQL, using the Laravel PHP framework and the Blade PHP templating engine, using Forge for all hosting.
-* What package/build manager will you use? 
+**List all the languages/frameworks/libraries/services/APIs you plan to use. Explain how they will tie together.**
+> This will be a webapp written in HTML, CSS, JavaScript, and PHP, using the Laravel PHP framework and the Blade PHP templating engine, using MySQL for 
+**What package/build manager will you use? **
 > We will use Composer and npm.
-* List what each person will work on. 
-> Everyone must make significant code contributions, or they will fail the class, see Syllabus.
-* Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.
-* Make sure the wiki page is easy to read.
+**List what each person will work on.**
+* Sign-in:
+* Create account:
+* Contacts:
+* Settings - Profile:
+* Settings - Emergency:
+* Settings - Info:
+* Settings - Invite:
+* Settings - Social:
+* Calendar:
+* Chat:
+* Home:
+* Shopping:
+**Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.**
+**Make sure the wiki page is easy to read.**
 * **Deployment**: How will you deploy? Which hosting provider(s)? Automation? Scripts?
 * Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development or deployment? Explain.
 * Is it a SPA or traditional? or mix? Explain. (My web application development lectures explain the difference.)
