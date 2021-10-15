@@ -1,5 +1,5 @@
 **List all the languages/frameworks/libraries/services/APIs you plan to use. Explain how they will tie together.**
-> This will be a webapp written in HTML, CSS, JavaScript, and PHP, using the Laravel PHP framework and the Blade PHP templating engine, using MySQL for 
+> This will be a webapp written in HTML, CSS, JavaScript, and PHP, using the Laravel PHP framework and the Blade PHP templating engine, using MySQL for database and authentication.
 **What package/build manager will you use? **
 > We will use Composer and npm.
 **List what each person will work on.**
@@ -16,9 +16,10 @@
 * Home:
 * Shopping:</ul>
 **Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.**
-**Make sure the wiki page is easy to read.**
 **Deployment: How will you deploy? Which hosting provider(s)? Automation? Scripts?**
+>We will be using Forge for all hosting.
 **Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development or deployment? Explain.**
+>We will be using
 **Is it a SPA or traditional? or mix? Explain. (My web application development lectures explain the difference.)**
 **List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.**
 **If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.**
