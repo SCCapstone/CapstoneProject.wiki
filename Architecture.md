@@ -16,7 +16,7 @@
 * Calendar:
 * Chat:
 * Home:
-* Shopping:
+* Shopping: Colin
 
 **Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.**
 
@@ -24,7 +24,7 @@
 >We will be using Forge for all hosting.
 
 **Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development or deployment? Explain.**
->We will be using
+>We will be using xampp for hosting during development.
 
 **Is it a SPA or traditional? or mix? Explain. (My web application development lectures explain the difference.)**
 
