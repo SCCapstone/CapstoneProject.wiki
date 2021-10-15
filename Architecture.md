@@ -53,5 +53,49 @@
 > For example, this webpage has a Header, Menu, and Content views (at least).
 
 **The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.**
+* users:
+* (contains user info such as username and password)
+
+* id -> integer
+* created_at -> date
+* updated_at -> date
+* username -> varChar
+* password -> varChar
+
+
+* contact_info:
+* (contains all contact info for each particular user)
+
+* id -> integer
+* created_at -> date
+* updated_at -> date
+* name -> varChar
+* phone -> integer
+* email -> varChar
+* gmail -> varChar
+* emergencyPhone -> integer
+* instagram -> varChar
+* snapchat -> varChar
+* venmo -> varChar
+
+
+* grocery_list:
+* (a list of grocery items, includes who added the item and the type of item)
+
+* id -> integer
+* created_at -> date
+* updated_at -> date
+* user -> varChar
+* food -> varChar
+* other -> varChar
+
+
+* reminders:
+* (a list of text reminders)
+
+* id -> integer
+* created_at -> date
+* updated_at -> date
+* reminders -> varChar
 
 **List of common queries you expect will be needed. Do any of then need to join tables?**
