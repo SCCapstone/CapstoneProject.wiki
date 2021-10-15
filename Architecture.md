@@ -1,6 +1,6 @@
 **List all the languages/frameworks/libraries/services/APIs you plan to use. Explain how they will tie together.**
 > This will be a webapp written in HTML, CSS, JavaScript, and PHP, using the Laravel PHP framework and the Blade PHP templating engine, using MySQL for database and authentication.
-**What package/build manager will you use? **
+**What package/build manager will you use?**
 > We will use Composer and npm.
 **List what each person will work on.**
 * Sign-in:
