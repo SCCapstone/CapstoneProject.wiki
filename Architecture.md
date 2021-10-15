@@ -5,17 +5,17 @@
 >We will use Composer and npm.<br>
 
 **List what each person will work on.**
-* Sign-in:
-* Create account:
-* Contacts:
+* Sign-in: Lauren
+* Create account: Lauren
+* Contacts: Nico
 * Settings - Profile:
-* Settings - Emergency:
-* Settings - Info:
+* Settings - Emergency: Roscoe
+* Settings - Housing Info: Roscoe
 * Settings - Invite:
-* Settings - Social:
-* Calendar:
+* Settings - Socials: Roscoe
+* Calendar: Camryn
 * Chat:
-* Home:
+* Home: Lauren
 * Shopping: Colin
 
 **Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.**
