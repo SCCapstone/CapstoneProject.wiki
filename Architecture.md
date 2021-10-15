@@ -14,7 +14,7 @@
 * Calendar:
 * Chat:
 * Home:
-* Shopping:  
+* Shopping:<br/>
 **Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.**
 **Make sure the wiki page is easy to read.**
 **Deployment: How will you deploy? Which hosting provider(s)? Automation? Scripts?**
