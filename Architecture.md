@@ -45,6 +45,7 @@
 * /chat
 
 **If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.**
+> We are not using a REST API.
 
 **The Views of your app. Embed the images from your Design Milestone. Typically, a webpage includes multiple views.**
 > For example, this webpage has a Header, Menu, and Content views (at least).
