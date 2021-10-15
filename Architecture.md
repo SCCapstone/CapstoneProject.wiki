@@ -8,13 +8,13 @@
 * Sign-in: Lauren
 * Create account: Lauren
 * Contacts: Nico
-* Settings - Profile:
+* Settings - Profile: Nico
 * Settings - Emergency: Roscoe
 * Settings - Housing Info: Roscoe
-* Settings - Invite:
+* Settings - Invite: Colin
 * Settings - Socials: Roscoe
 * Calendar: Camryn
-* Chat:
+* Chat: Camryn
 * Home: Lauren
 * Shopping: Colin
 
