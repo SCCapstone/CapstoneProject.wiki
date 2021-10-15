@@ -6,25 +6,22 @@
 
 **List what each person will work on.**
 * Camryn
+    * Calendar
+    * Chat
+* Colin
+    * Settings - Invite
+    * Shopping
+* Lauren
     * Create account
     * Home
     * Sign-in
-* Colin
-* Lauren
 * Nico
+    * Contact
+    * Settings - Profile
 * Roscoe
-* Sign-in: Lauren
-* Create account: Lauren
-* Contacts: Nico
-* Settings - Profile: Nico
-* Settings - Emergency: Roscoe
-* Settings - Housing Info: Roscoe
-* Settings - Invite: Colin
-* Settings - Socials: Roscoe
-* Calendar: Camryn
-* Chat: Camryn
-* Home: Lauren
-* Shopping: Colin
+    * Settings - Emergency
+    * Settings - Housing Info
+    * Settings - Socials
 
 **Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.**
 
