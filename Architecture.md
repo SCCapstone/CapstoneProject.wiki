@@ -27,8 +27,21 @@
 >We will be using xampp for hosting during development.
 
 **Is it a SPA or traditional? or mix? Explain. (My web application development lectures explain the difference.)**
+>It will be a traditional webapp.
 
 **List of URLs you will implement. Explain any search arguments in English. Link (actual hyperlink) each URL to the page it shows in your Detailed Design milestone.**
+* /contacts
+* /settings
+* /settings/profile
+* /settings/emergency
+* /settings/info
+* /settings/invite
+* /settings/social
+* /sign-in
+* [/sign-in/sign-up](https://user-images.githubusercontent.com/59971643/134828689-05dddaaf-42c4-4a25-a76c-851b571340b6.png)
+* /shopping
+* /calendar
+* /chat
 
 **If implementing a REST API, document it. List all methods, parameters, and give English description of what they do.**
 
