@@ -1,7 +1,7 @@
-* List all the languages/frameworks/libraries/services/APIs you plan to use. Explain how they will tie together. 
-> For example: This will be a native Android app written in Kotlin, using the android.graphics library, using firebase real-time database for cloud data, and firebase authentication for user accounts.
+* List all the languages/frameworks/libraries/services/APIs you plan to use. Explain how they will tie together.
+> This will be a webapp written in HTML, CSS, JavaScript, PHP, and MySQL, using the Laravel PHP framework and the Blade PHP templating engine, using Forge for all hosting.
 * What package/build manager will you use? 
-> npm, gradle, yarn, flutter, pipenv, etc.
+> We will use Composer and npm.
 * List what each person will work on. 
 > Everyone must make significant code contributions, or they will fail the class, see Syllabus.
 * Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.
