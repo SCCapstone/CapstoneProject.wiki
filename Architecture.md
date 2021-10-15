@@ -5,6 +5,14 @@
 >We will use Composer and npm.<br>
 
 **List what each person will work on.**
+* Camryn
+    * Create account
+    * Home
+    * Sign-in
+* Colin
+* Lauren
+* Nico
+* Roscoe
 * Sign-in: Lauren
 * Create account: Lauren
 * Contacts: Nico
