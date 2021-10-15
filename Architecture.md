@@ -23,8 +23,6 @@
     * Settings - Housing Info
     * Settings - Socials
 
-**Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.**
-
 **Deployment: How will you deploy? Which hosting provider(s)? Automation? Scripts?**
 >We will be using Forge for all hosting.
 
