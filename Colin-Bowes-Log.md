@@ -1,3 +1,7 @@
+Wrote the Architecture wiki page. Learned some PHP. Got Project Description wiki page and all repository Issues in order.
+
+**_Edited: 2021-10-17 @ 19:12_**
+
 Wrote a few of the PoC goals. Re-learned the basics of HTML & CSS.
 
 **_Edited: 2021-10-11 @ 15:48_**
