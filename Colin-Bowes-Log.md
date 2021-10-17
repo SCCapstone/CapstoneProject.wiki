@@ -1,4 +1,4 @@
-Wrote the Architecture wiki page. Learned some PHP. Got Project Description wiki page and all repository Issues in order.
+Wrote most of the Architecture wiki page. Learned some PHP. Got Project Description wiki page and all repository Issues in order.
 
 **_Edited: 2021-10-17 @ 19:12_**
 
