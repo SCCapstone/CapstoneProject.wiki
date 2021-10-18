@@ -1,3 +1,6 @@
+## **October 17th**
+Our group met to finish looking over the architecture milestone today. On Friday, four of us met and finished it. We also used Friday as a checkpoint to make sure everyone was caught up with PHP, MySQL, and Laravel, as these were languages that were unfamiliar to us. We also bought a Laravel Forge account on Friday. We are planning on working on the next milestone during our Tuesday meeting. 
+
 ## **October 10th**
 Our group decided to skip our weekly meeting this week as we had finished the Requirements milestone this past Tuesday and only had to work on the individual Research milestone. For the research milestone, I focused on HTML and CSS and how to use them to create a calendar and a checklist. These are two features that our website will heavily rely on, so I wanted to get a head start in learning how to implement these tools. I am feeling more confident in my HTML and CSS abilities, but am still struggling with JavaScript, so I primarily used open-source code and made it work for my project.  
 
