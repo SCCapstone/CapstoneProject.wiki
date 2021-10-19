@@ -19,6 +19,10 @@ I uploaded my edited and text annotated page design for the Contacts page. We ma
 
 I uploaded my research portion of the project. I worked on using php and xammp with mysql to create a dynamic database that can be added to and drawn from within the webpage. I've created a few smaller iterations of the project but only the basic info one is uploaded because that's the one that contains all the necessary info to use and manipulate for later projects. We communicated and collectively uploaded our requirements info. 
 
-**October 15, 2021 15:07
+**October 15, 2021 15:07**
 
 I created a list of schemas, urls, and queries for our current path. I also significantly familiarized myself with the Laravel framework so that I could organize the project and commit to how we will be designing the project. I was assigned a list of pages that will be my main focuses within the code as well.
+
+**October 19, 2021 10:03**
+
+Last night I uploaded the basic framework necessary for our project to work off of. This includes the primary view files stripped down and organized. As a group tonight we should be able to build use these preset files to start creating standardized styles and views.
