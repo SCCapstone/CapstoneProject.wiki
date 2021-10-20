@@ -1,17 +1,20 @@
-**Oct 17, 2021**
+## **Oct 24, 2021**
+
+4 of us met on Sunday night to look over what we needed to do for the week. We all met Tuesday night and created our Source Control. Nico made the framework that we all then pulled into our separate GitHub branches. I created the universal navigation bar for our application in my branch. Once completed and happy with, merged with the main branch. 
+
+## **Oct 17, 2021**
 
 Individually worked on Laravel framework, PHP, and mySQL to make sure our environments are working. Friday night we met and finished our Architecture information. This week we will collectively create an app in our environments 
 
-
-**Oct 10, 2021**
+## **Oct 10, 2021**
 
 Met with group on Sunday to touch base. Met Tuesday night to finish Requirements and PoC pages. My goal is to be done with my individual research portion Thursday night. 
 
-**Oct 3, 2021**
+## **Oct 3, 2021**
 
 Didn't do much. Met on Sunday and Tuesday with my group. Plan on working through Research and Requirements this week. Started on my research looking into HTML, CSS, and JavaScript. Made a demo with HTML, CSS and plan to incorporate JavaScript next week. My demo will welcome the user, ask for user's name, and print it out. 
 
-**Sept 26, 2021**
+## **Sept 26, 2021**
 
 This week went hand-in-hand with last. Worked on a draft of the Home Page on Figma. Tuesday the group met to determine color scheme and layout of pages to create a cohesive application. Walked away from that meeting and create a final draft of the Home Page that aligned with the characteristics we discussed. Finished my page Tuesday night. 
 
@@ -22,14 +25,14 @@ Sunday night we met as a group and looked over the pages to make sure they were 
 We assigned pages to upload as follows:
 Lauren -- Sign in, Sign Up, Settings Information, Settings Roommates, Homepage. Nico -- Contacts. Camryn -- Settings Personal, Settings Socials, Settings Emergency, Calendar. Roscoe -- Chat. Colin -- Grocery.  
 
-**Sept 19, 2021**
+## **Sept 19, 2021**
 
 Met with our group and assigned pages to work on for our prototype. Did not work much on my prototype page last week but will be working on it before Tuesday so that we can come together as a group and make each page cohesive and aesthetic. I am assigned the homepage so I'll be making the main landing page that will navigate to subpages. 
 
-**Sept 12, 2021**
+## **Sept 12, 2021**
 
 Met in person Tuesday. Worked through ideas for our project. Decided to go with a roommate app. Creating 1 persona and 1 user story (Sam) for our project. Changed formats of User Stories to comply with rubric. 
 
-**Sept 5, 2021**
+## **Sept 5, 2021**
 
 First group meeting. Previous week got in contact with all groups members, set up weekly times to meet (Sunday and Tuesday). Thought about ideas for group project but haven't chosen one. I added Milestones, the Team Organization Wiki Page, and Project Description Page
