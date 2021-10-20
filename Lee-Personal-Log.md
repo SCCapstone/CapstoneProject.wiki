@@ -4,7 +4,7 @@
 
 ## **Oct 17, 2021**
 
-Individually worked on Laravel framework, PHP, and mySQL to make sure our environments are working. Friday night we met and finished our Architecture information. This week we will collectively create an app in our environments 
+Individually worked on Laravel framework, PHP, and mySQL to make sure our environments are working. Friday night 4 of us met and finished our Architecture information. This week we will collectively create an app in our environments 
 
 ## **Oct 10, 2021**
 
