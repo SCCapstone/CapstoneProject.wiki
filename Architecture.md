@@ -125,12 +125,16 @@ Settings -- Roommates Information:
     * updated_at -> date
     * user -> varChar
     * food -> varChar
+    * drinks -> varChar
+    * supplies -> varChar
     * other -> varChar
 * reminders: (a list of text reminders)
     * id -> integer
     * created_at -> date
     * updated_at -> date
-    * reminders -> varChar
+    * assignments -> varChar
+    * meetings -> varChar
+    * bills -> varChar
 
 **List of common queries you expect will be needed. Do any of then need to join tables?**
 > None need to join tables.
