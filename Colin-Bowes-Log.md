@@ -1,3 +1,7 @@
+Started familiarizing myself with Laravel and got it working on my computer. Made first commits to Shopping page.
+
+**_Edited: 2021-10-24 @ 19:48_**
+
 Wrote most of the Architecture wiki page. Learned some PHP. Got Project Description wiki page and all repository Issues in order.
 
 **_Edited: 2021-10-17 @ 19:12_**
