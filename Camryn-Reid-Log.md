@@ -1,3 +1,6 @@
+## **October 24th**
+Our group met for our usual Sunday meeting. We ensured that we had met all of the deliverables for the week. The final assignment I had for yesterday was to set up an AWS Account and create a server in Laravel Forge. It took some trial/error, but I finally got it figured out. The only issue that has not been fixed yet is that our code does not have a composer.json file. We will be adding that file to the repository this week and then Forge should be completely set up. 
+
 ## **October 17th**
 Our group met to finish looking over the architecture milestone today. On Friday, four of us met and finished it. We also used Friday as a checkpoint to make sure everyone was caught up with PHP, MySQL, and Laravel, as these were languages that were unfamiliar to us. We also bought a Laravel Forge account on Friday. We are planning on working on the next milestone during our Tuesday meeting. 
 
