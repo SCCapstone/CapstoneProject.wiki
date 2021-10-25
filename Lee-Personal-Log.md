@@ -1,6 +1,6 @@
 ## **Oct 24, 2021**
 
-4 of us met on Sunday night to look over what we needed to do for the week. We all met Tuesday night and created our Source Control. Nico made the framework that we all then pulled into our separate GitHub branches. I created the universal navigation bar for our application in my branch. Once completed and happy with, merged with the main branch. This meeting mainly consisted of us troubleshooting our environment issues and any Git issues we faced. 
+4 of us met on Sunday night to look over what we needed to do for the week. We all met Tuesday night and created our Source Control. Nico made the framework that we all then pulled into our separate GitHub branches. I created the universal navigation bar for our application in my branch. Once completed and happy with, merged with the main branch. This meeting mainly consisted of us troubleshooting our environment issues and any Git issues we faced. We also met Sunday night to make sure all of our deliverables were completed. I finished the Testing Technology. We also looked towards the next milestone and will meet Tuesday.
 
 ## **Oct 17, 2021**
 
