@@ -9,3 +9,27 @@ Today we met up to discuss our goals and most important features we are planning
 **Sep 21, 2021**
 
 After spending a week designing prototypes for each page of our app, we converged to begin discussing our color schemes and fonts. We eventually decided on a general universal scheme for the GUI and began working on designing further prototypes with various alternative graphics programs.
+
+**Sep 26, 2021**
+
+We went over the designs that we individually made for each page in our app and discussed which elements were worth keeping and integrating into all pages in general. We also discussed other design editor programs we could use that might be more suited to our project.
+
+**Oct 5, 2021**
+
+In this meeting, we went over the requirements milestone. We individually came up with the most important requirements for each of the specific pages we were tasked with designing and cross-references our thoughts. We also hashed out a general idea of what each person would be doing for the research milestone, so that we would not be repeating each other's work
+
+**Oct 10, 2021**
+
+We just very briefly went over future assignments and what each of our research milestones covered. We have pretty much confirmed by this point that we will primarily be using PHP to construct our project.
+
+**Oct 12, 2021**
+
+We mostly spent this meeting discussing our choice of framework, eventually settling on Laravel. We continued to answer and discuss the functionality of our app, based on the provided prompts pertaining to mobile applications.
+
+**Oct 19, 2021**
+
+During this meeting, we checked different ways we could work collaboratively through Github and different manners and cloning and pushing repos. We tried to use VSCodeTogether but ultimately decided it was an unnecessary complication. We all just ascertained that we could properly access the repo through VSCode and coordinated our merge conflict tests.
+
+**Oct 24, 2021**
+
+After determining that we had fulfilled the requirements for the week, we discussed how to split up the work for the ELS milestone. We determined who would be writing each paragraph and I will be working on establishing the functionality of our Runners.
