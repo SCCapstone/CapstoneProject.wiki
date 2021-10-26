@@ -25,4 +25,4 @@ I created a list of schemas, urls, and queries for our current path. I also sign
 
 **October 19, 2021 10:03**
 
-Last night I uploaded the basic framework necessary for our project to work off of. This includes the primary view files stripped down and organized. As a group tonight we should be able to build use these preset files to start creating standardized styles and views.
+Last night I uploaded the basic framework necessary for our project to work off of. This includes the primary view files stripped down and organized. As a group tonight we built and troubleshot our project together. We made sure that all of our computers could run the website. Everyone that was prepared with all of the software necessary also made sure that we could do the merge conflicts. I also started work on the readme. I finished most but for the testing apparatuses to be used.
