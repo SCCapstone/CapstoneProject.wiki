@@ -10,5 +10,5 @@ Are there any intellectual property constraints placed by your client? or by the
 
 Can your users use your app to break the law? post copyright works on your webapp? steal information? etc.
 > * There is a chat feature between roommates which is unmoderated.
-> * There is no option to upload files, but users can copy copyrighted data and paste into the discussions forum. 
-> * User's information by users with malicious intent
+> * There is no option to upload files, but users can copy copyrighted data and paste. 
+> * User's information could be compromised by users with malicious intent
