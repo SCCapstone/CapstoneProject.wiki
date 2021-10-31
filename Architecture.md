@@ -101,13 +101,13 @@ Settings -- Roommates Information:
 ![Screen Shot 2021-09-26 at 7 54 14 PM](https://user-images.githubusercontent.com/59971643/134828710-1907dd55-402a-4daf-896e-6f481184b335.png)
 
 **The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.**
-* users: (contains user info such as username and password)
+* Users: (contains user info such as username and password)
     * id -> integer
     * created_at -> date
     * updated_at -> date
     * username -> varChar
     * password -> varChar
-* contact_info: (contains all contact info for each particular user)
+* Contact_info: (contains all contact info for each particular user)
     * id -> integer
     * created_at -> date
     * updated_at -> date
@@ -119,7 +119,7 @@ Settings -- Roommates Information:
     * instagram -> varChar
     * snapchat -> varChar
     * venmo -> varChar
-* grocery_list: (a list of grocery items, includes who added the item and the type of item)
+* Grocery_list: (a list of grocery items, includes who added the item and the type of item)
     * id -> integer
     * created_at -> date
     * updated_at -> date
@@ -128,7 +128,7 @@ Settings -- Roommates Information:
     * drinks -> varChar
     * supplies -> varChar
     * other -> varChar
-* reminders: (a list of text reminders)
+* Reminders: (a list of text reminders)
     * id -> integer
     * created_at -> date
     * updated_at -> date
