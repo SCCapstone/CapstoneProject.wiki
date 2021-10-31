@@ -1,3 +1,8 @@
+## **October 31st**
+Today during the weekly Sunday meeting, Roscoe did not show up and did not tell anybody that he would be missing this meeting. Additionally, he did not show up to Tuesday's (10/26) meeting and only gave us an hour notice. At Tuesday's meeting, the other four of us finished the legal and security portion of this weeks milestone. 
+
+Additionally, on Tuesday, I realized that I could not add everyone to the Laravel Forge server using their individual accounts, so I created the account using a team login so that we could all access it. I also made sure that during Tuesday's meeting, we added .DS_Store to the gitignore and deleted Roscoe's CapstoneProject.vscode file. 
+
 ## **October 24th**
 Our group met for our usual Sunday meeting. We ensured that we had met all of the deliverables for the week. The final assignment I had for yesterday was to set up an AWS Account and create a server in Laravel Forge. It took some trial/error, but I finally got it figured out. The only issue that has not been fixed yet is that our code does not have a composer.json file. We will be adding that file to the repository this week and then Forge should be completely set up. 
 
