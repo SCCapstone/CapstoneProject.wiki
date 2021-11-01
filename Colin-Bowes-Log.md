@@ -1,3 +1,7 @@
+Wrote Security Issues wiki page.
+
+**_Edited: 2021-11-01 @ 00:47_**
+
 Started familiarizing myself with Laravel and got it working on my computer. Made first commits to Shopping page. Found coding style guide for use in the project.
 
 **_Edited: 2021-10-24 @ 19:48_**
