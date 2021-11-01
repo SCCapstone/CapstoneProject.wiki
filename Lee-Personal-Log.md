@@ -1,5 +1,5 @@
 ## **Oct 31, 2021**
-
+This week, I made the legal issues page. Not a super busy week.
 
 ## **Oct 24, 2021**
 
