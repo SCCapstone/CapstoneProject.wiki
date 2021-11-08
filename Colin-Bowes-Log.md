@@ -1,3 +1,7 @@
+Wrote Shopping page.
+
+**_Edited: 2021-11-07 @ 19:59_**
+
 Wrote Security Issues wiki page.
 
 **_Edited: 2021-11-01 @ 00:47_**
