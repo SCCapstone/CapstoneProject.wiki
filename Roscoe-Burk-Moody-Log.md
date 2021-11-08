@@ -33,3 +33,11 @@ During this meeting, we checked different ways we could work collaboratively thr
 **Oct 24, 2021**
 
 After determining that we had fulfilled the requirements for the week, we discussed how to split up the work for the ELS milestone. We determined who would be writing each paragraph and I will be working on establishing the functionality of our Runners.
+
+**Nov 2, 2021**
+
+This week, we focused on designing the layouts and navigational elements for the various pages of our application. We began composing our html and css  files, before converting them with blade.php extensions and creating the routes so that they will be compatible with the Laravel framework.
+
+**Nov 8, 2021**
+
+This meeting was extremely short and functioned more as a general check-in for the group than anything else. We simply reestablished where we were all at and determined that we would discuss the goals for this week the following Tuesday.
