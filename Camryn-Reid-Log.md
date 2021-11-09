@@ -1,3 +1,6 @@
+## **November 7th**
+This week I worked on fine-tuning the Calendar page, as this is one of my assigned pages. I also worked with Lauren a little bit on the universal top navigation bar. 
+
 ## **October 31st**
 Today during the weekly Sunday meeting, Roscoe did not show up and did not tell anybody that he would be missing this meeting. Additionally, he did not show up to Tuesday's (10/26) meeting and only gave us an hour notice. At Tuesday's meeting, the other four of us finished the legal and security portion of this weeks milestone. 
 
