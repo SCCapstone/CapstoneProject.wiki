@@ -42,6 +42,6 @@ This week, we focused on designing the layouts and navigational elements for the
 
 This meeting was extremely short and functioned more as a general check-in for the group than anything else. We simply reestablished where we were all at and determined that we would discuss the goals for this week the following Tuesday.
 
-**Nov 8, 2021**
+**Nov 9, 2021**
 
 We continued to discuss the visualization of our project over the course of this meeting, while also debugging certain styling issues that concerned the navigation header. We established that for this week, we are going to continue working on the visuals and styling of our webpages.
