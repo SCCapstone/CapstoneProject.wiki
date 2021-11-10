@@ -1,3 +1,6 @@
+## **November 7, 2021**
+Last week I was assigned to create one of the three pages I will make by the end of the semester. I finished the home page to look as it will during proof of concepts. 
+
 ## **Oct 31, 2021**
 This week I made the legal issues page. Not a super busy week.
 
