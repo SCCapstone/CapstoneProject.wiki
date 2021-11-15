@@ -1,3 +1,6 @@
+## **November 21, 2021**
+Met as a group Sunday. Worked on sign-in, sign-up pages. Need to get the google log-in embedded link to connect to the right OAuth I created. Need to also connect input given by user to database and encrypt password or at least not show input. 
+
 ## **November 14, 2021**
 Met as a team. Touched base on any struggles. My main struggle was merging to the main branch because I was not first merging main to my individual branch. For the rest of the week I worked on the sign-in page and this week plan on implementing our database within the home/sign-in/sign-up pages. 
 
