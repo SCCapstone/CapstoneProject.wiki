@@ -27,6 +27,14 @@ I created a list of schemas, urls, and queries for our current path. I also sign
 
 Last night I uploaded the basic framework necessary for our project to work off of. This includes the primary view files stripped down and organized. As a group tonight we built and troubleshot our project together. We made sure that all of our computers could run the website. Everyone that was prepared with all of the software necessary also made sure that we could do the merge conflicts. I also started work on the readme. I finished most but for the testing apparatuses to be used.
 
-**October 29, 2021 9:06**
+**October 29, 2021 17:06**
 
 Tonight we worked as a group on the Legal and Security wiki pages. Lauren typed the legal page and Colin typed the security page. Camryn and I gave ideas and contributions vocally on these pages. Roscoe was assigned the Ethical wiki page. He was also asked to at least pull the code and rid the project of unnecessary additions.
+
+**November 9, 2021**
+
+We met as a group and spent the first half discussing the firing situation directly with Roscoe. We detailed everything that he hasn't done this semester and what we have been expecting and having to do to compensate for his lack of effort. I don't know if any of that stuck, but I suppose that, given the 48 hour extension resulted in work being turned in, he won't be fired. We'll have a lot of organizing and personal handling ahead relating to this situation. The rest of the meeting we spent discussing our work for the coming week. We established and reinforced that while he had met last week's deadline, late, Roscoe would still have an equal if not greater amount of work due the rest of the weeks and this would have to be done on time. We set up for our next meeting on Sunday with the expectation that each of us would have fully completed our assigned pages graphically.
+
+**November 14, 2021 15:52**
+
+We had our Sunday catch up meeting today. I established that I had been primarily focusing on getting my pages designed visually and functionally for the main branch. I've now merged that branch and will be focusing on preparing for our Tuesday meeting. In that meeting we will attempt to, as a group, research and iron out the functionality of the database system and how it will work in our given webpages. This will involve reading from and writing to input boxes and external sections. We must all come prepared to do so without further styling work so we may all focus on database stuff.
