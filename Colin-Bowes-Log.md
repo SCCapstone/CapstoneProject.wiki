@@ -1,3 +1,7 @@
+Worked on Invite Settings page.
+
+**_Edited: 2021-11-14 @ 19:48_**
+
 Wrote Shopping page.
 
 **_Edited: 2021-11-07 @ 19:59_**
