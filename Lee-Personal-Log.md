@@ -1,3 +1,6 @@
+## **November 14, 2021**
+Met as a team. Touched base on any struggles. My main struggle was merging to the main branch because I was not first merging main to my individual branch. For the rest of the week I worked on the sign-in page and this week plan on implementing our database within the home/sign-in/sign-up pages. 
+
 ## **November 7, 2021**
 Last week I was assigned to create one of the three pages I will make by the end of the semester. I finished the home page to look as it will during proof of concepts. 
 
