@@ -1,3 +1,6 @@
+## **November 14th**
+This week I worked on creating the design pages for the calendar and discussion pages. During the Sunday meeting, we planned to begin the database work. 
+
 ## **November 7th**
 This week I worked on fine-tuning the Calendar page, as this is one of my assigned pages. I also worked with Lauren a little bit on the universal top navigation bar. 
 
