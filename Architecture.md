@@ -102,13 +102,11 @@ Settings -- Roommates Information:
 
 **The Database schema: set of tables/documents with list of attributes and their types. Describe each table and attribute in English.**
 * Users: (contains user info such as username and password)
-    * id -> integer
     * created_at -> date
     * updated_at -> date
     * username -> varChar
     * password -> varChar
 * Contact_info: (contains all contact info for each particular user)
-    * id -> integer
     * created_at -> date
     * updated_at -> date
     * name -> varChar
@@ -120,7 +118,6 @@ Settings -- Roommates Information:
     * snapchat -> varChar
     * venmo -> varChar
 * Grocery_list: (a list of grocery items, includes who added the item and the type of item)
-    * id -> integer
     * created_at -> date
     * updated_at -> date
     * user -> varChar
@@ -129,7 +126,6 @@ Settings -- Roommates Information:
     * supplies -> varChar
     * other -> varChar
 * Reminders: (a list of text reminders)
-    * id -> integer
     * created_at -> date
     * updated_at -> date
     * assignments -> varChar
