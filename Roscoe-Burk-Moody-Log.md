@@ -45,3 +45,15 @@ This meeting was extremely short and functioned more as a general check-in for t
 **Nov 9, 2021**
 
 We continued to discuss the visualization of our project over the course of this meeting, while also debugging certain styling issues that concerned the navigation header. We established that for this week, we are going to continue working on the visuals and styling of our webpages.
+
+**Nov 14, 2021**
+
+In this meeting, we simply briefly convened to double check what each member had been working on and to touch base. We the reestablished what the objectives for the week would be and adjourned the meeting.
+
+**Nov 16, 2021**
+
+We established in this meeting that it is time to begin focusing on databases. We reiterated what everyone will be studying in the coming week and made a particular emphasis on creating database-altering webforms and learning how MYSQL interacts with Google user data.
+
+**Nov 21, 2021**
+
+With Thanksgiving break quickly approaching, we met to discuss what our meeting times will be for the coming week. We decided to have everyone post their availability over break into the GroupMe chat and discussions for our future meeting times are currently ongoing.
