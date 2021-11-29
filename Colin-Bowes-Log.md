@@ -1,3 +1,7 @@
+Worked on integration of MySQL queries into pages.
+
+**_Edited: 2021-11-29 @ 13:56_**
+
 Wrote universal settings navigation sidebar. Wrote settings invite page. Worked on shopping page in preparation for MySQL integration.
 
 **_Edited: 2021-11-22 @ 14:29_**
