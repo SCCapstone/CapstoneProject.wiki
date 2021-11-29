@@ -1,3 +1,6 @@
+## **November 28, 2021**
+Schedules were too hard to find a common time. Decided to work individually this week. I need to catch up on database work and get the Google OAuth working for the PoC.
+
 ## **November 21, 2021**
 Met as a group Sunday. Worked on sign-in, sign-up pages. Need to get the google log-in embedded link to connect to the right OAuth I created. Need to also connect input given by user to database and encrypt password or at least not show input. 
 
