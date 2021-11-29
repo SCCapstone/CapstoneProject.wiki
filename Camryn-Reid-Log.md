@@ -1,3 +1,9 @@
+## **November 28th**
+I have been working on learning how to implement the database into the calendar and discussion pages. Additionally, I have begun research on how to include the google calendar implementation into the google authentication. 
+
+## **November 21st**
+This week I continued my work on the design pages for the calendar and discussion pages. Since so many of our group members will be unable to attend tuesday's meeting, we decided to cancel. I have also begun the research for databases and using Google authentication.
+
 ## **November 14th**
 This week I worked on creating the design pages for the calendar and discussion pages. During the Sunday meeting, we planned to begin the database work. 
 
