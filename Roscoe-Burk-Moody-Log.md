@@ -57,3 +57,7 @@ We established in this meeting that it is time to begin focusing on databases. W
 **Nov 21, 2021**
 
 With Thanksgiving break quickly approaching, we met to discuss what our meeting times will be for the coming week. We decided to have everyone post their availability over break into the GroupMe chat and discussions for our future meeting times are currently ongoing.
+
+**Nov 30, 2021**
+
+Having begun working on implementing MySQL databasing into the project, we turned our focus towards working on making sure the project is deployed for the PoC milestone. We spent the meeting researching domain names and deployment methods.
