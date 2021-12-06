@@ -1,3 +1,6 @@
+## **December 5, 2021**
+Met as a team. Worked solely on deployment this week. Had a lot of trouble with setting up our database with Forge. The pages not set up with the database deployed perfectly, but really honed in on getting the database to work. Recorded my portion of the demo and the deployment portion of the demo. Continued on the database migrations after PoC through the weekend. 
+
 ## **November 28, 2021**
 Schedules were too hard to find a common time. Decided to work individually this week. I need to catch up on database work and get the Google OAuth working for the PoC.
 
