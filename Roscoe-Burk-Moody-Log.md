@@ -61,3 +61,7 @@ With Thanksgiving break quickly approaching, we met to discuss what our meeting 
 **Nov 30, 2021**
 
 Having begun working on implementing MySQL databasing into the project, we turned our focus towards working on making sure the project is deployed for the PoC milestone. We spent the meeting researching domain names and deployment methods.
+
+**Dec 5, 2021**
+
+We met briefly to discuss deployment issues that we are facing in our project and deliberated over how we can find solutions to the issue of deploying a database. We resolved to do further research and reconvene in order to redeploy over web application through Digital Ocean
