@@ -65,3 +65,7 @@ Having begun working on implementing MySQL databasing into the project, we turne
 **Dec 5, 2021**
 
 We met briefly to discuss deployment issues that we are facing in our project and deliberated over how we can find solutions to the issue of deploying a database. We resolved to do further research and reconvene in order to redeploy over web application through Digital Ocean
+
+**Jan 20, 2022**
+
+We reconvened to begin discussing the plan for the coming set of deadlines for the Spring semester. We talked about looking for help in redeploying the app and possibly taking advice from someone who has a lot more experience in this field. We also agreed to begin researching unit testing with Laravel and tossed around some ideas of where to begin our research.
