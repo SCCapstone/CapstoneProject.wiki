@@ -38,3 +38,7 @@ We met as a group and spent the first half discussing the firing situation direc
 **November 14, 2021 15:52**
 
 We had our Sunday catch up meeting today. I established that I had been primarily focusing on getting my pages designed visually and functionally for the main branch. I've now merged that branch and will be focusing on preparing for our Tuesday meeting. In that meeting we will attempt to, as a group, research and iron out the functionality of the database system and how it will work in our given webpages. This will involve reading from and writing to input boxes and external sections. We must all come prepared to do so without further styling work so we may all focus on database stuff.
+
+**January 20, 2022**
+
+We had our first Thursday meeting for the second semester. We established that our meetings would now take place Thursday at 17:00 and Sunday at 18:00. Our Sunday meeting will be longer to make up for the loss of time from having to move our main in-person meetings to Thursday. I contacted a professor and we're now trying to setup a meeting for Monday ideally or Wednesday at the latest. This should help us fill in the information and knowledge that we still lack in relation to deployment and database management. Camryn or Lauren will join the meeting as well. We also agreed to continue researching independently the testing process for the next assignment. 
