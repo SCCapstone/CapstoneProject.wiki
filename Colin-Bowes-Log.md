@@ -1,3 +1,7 @@
+Nothing this past week.
+
+**_Edited: 2022-01-23 @ 18:09_**
+
 Worked on integration of MySQL queries into pages.
 
 **_Edited: 2021-11-29 @ 13:56_**
