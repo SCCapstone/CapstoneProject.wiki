@@ -1,3 +1,24 @@
+## **January 23, 2022**
+Will join meeting tonight at 5. 
+
+## **January 16, 2022**
+I sent my updated schedule so that as a team we could find new meeting times. As a team, we will now meet Sundays at 6 and Thursdays at 5. Accidentally missed the Sunday meeting. Met on Thursday. I individually researched testing methods.  
+
+## **January 9, 2022**
+Got back to school. Didn't do much for this class but get organized. 
+
+## **January 2, 2022**
+Break.
+
+## **December 26, 2021**
+Break.
+
+## **December 19, 2021**
+Break.
+
+## **December 12, 2021**
+Break.
+
 ## **December 5, 2021**
 Met as a team. Worked solely on deployment this week. Had a lot of trouble with setting up our database with Forge. The pages not set up with the database deployed perfectly, but really honed in on getting the database to work. Recorded my portion of the demo and the deployment portion of the demo. Continued on the database migrations after PoC through the weekend. 
 
