@@ -1,4 +1,4 @@
-## **January 23, 2022##
+## **January 23, 2022**
 Reaching out to other teachers to find someone to help us work through deployment issues so we can do the testing milestone. Planning to meet with a teacher either Monday or Wednesday this coming week. 
 
 ## **January 16, 2022**
