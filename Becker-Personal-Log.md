@@ -42,3 +42,7 @@ We had our Sunday catch up meeting today. I established that I had been primaril
 **January 20, 2022**
 
 We had our first Thursday meeting for the second semester. We established that our meetings would now take place Thursday at 17:00 and Sunday at 18:00. Our Sunday meeting will be longer to make up for the loss of time from having to move our main in-person meetings to Thursday. I contacted a professor and we're now trying to setup a meeting for Monday ideally or Wednesday at the latest. This should help us fill in the information and knowledge that we still lack in relation to deployment and database management. Camryn or Lauren will join the meeting as well. We also agreed to continue researching independently the testing process for the next assignment. 
+
+**January 23, 2022**
+
+First Sunday meeting beginning at 18:00 was participated in today. We all gave updates on our research within unit testing. I've primarily been using Laravel docs on unit testing. We will also not be meeting Portia this Monday but most likely Wednesday now. I will look into scheduling that meeting with her on Monday if possible.
