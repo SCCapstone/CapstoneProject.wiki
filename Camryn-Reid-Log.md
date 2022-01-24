@@ -1,6 +1,8 @@
 ## **January 23, 2022**
 Reaching out to other teachers to find someone to help us work through deployment issues so we can do the testing milestone. Planning to meet with a teacher either Monday or Wednesday this coming week. 
 
+I have implemented using Trello to help our group stay organized this semester. We struggled with remembering the small tasks, so at the end of every meeting, we will be adding our new to-do items before we leave the meeting so nobody forgets anything and everyone can be more responsible for their part. 
+
 ## **January 16, 2022**
 Collected the new semester schedules of everyone in the group to determine new meeting times. As a group, we have decided to meet Sundays at 6pm and Thursdays at 5pm. We will be trying to front-load the work for each week so by the Thursday meetings, we will be polishing the work and helping others finish what is required. 
 
