@@ -1,3 +1,24 @@
+## **January 23, 2022##
+Reaching out to other teachers to find someone to help us work through deployment issues so we can do the testing milestone. Planning to meet with a teacher either Monday or Wednesday this coming week. 
+
+## **January 16, 2022**
+Collected the new semester schedules of everyone in the group to determine new meeting times. As a group, we have decided to meet Sundays at 6pm and Thursdays at 5pm. We will be trying to front-load the work for each week so by the Thursday meetings, we will be polishing the work and helping others finish what is required. 
+
+## **January 9, 2022**
+Talking with teammates about when our schedules will be lining up, people (including myself) are still figuring out classes/clubs/work schedules. 
+
+## **January 2, 2022**
+Break.
+
+## **December 26, 2021**
+Break.
+
+## **December 19, 2021**
+Break.
+
+## **December 12, 2021**
+Break.
+
 ## **November 28th**
 I have been working on learning how to implement the database into the calendar and discussion pages. Additionally, I have begun research on how to include the google calendar implementation into the google authentication. 
 
