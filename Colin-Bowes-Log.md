@@ -1,3 +1,7 @@
+Created behavioral test using Selenium IDE.
+
+**_Edited: 2022-01-30 @ 17:57_**
+
 Nothing this past week.
 
 **_Edited: 2022-01-23 @ 18:09_**
