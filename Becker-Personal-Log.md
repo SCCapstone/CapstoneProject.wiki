@@ -46,3 +46,8 @@ We had our first Thursday meeting for the second semester. We established that o
 **January 23, 2022**
 
 First Sunday meeting beginning at 18:00 was participated in today. We all gave updates on our research within unit testing. I've primarily been using Laravel docs on unit testing. We will also not be meeting Portia this Monday but most likely Wednesday now. I will look into scheduling that meeting with her on Monday if possible.
+
+**January 31, 2022**
+
+We met this Sunday virtually to discuss the current situation of the assignments and server. Roscoe and Colin had been tasked with completing the actionable portions of the testing milestone for this week while Lauren, Camryn, and I worked on the deployment of the website. I had succeeded in getting the server deployed on Friday. Saturday afternoon it went down and I've been attempting to figure out why since then. I eventually found an access log that relates to a known security vulnerability in phpunit. There was then data from the database that was output so I believe that the security vulnerability was successfully exploited. The server went down almost immediately after this attack was made. I've been trying to get the server back online since then with little to no success. I've since taken the server offline as it isn't displaying so it's not useful to be up and simultaneously it is being bombarded with attack attempts from various locations and given the unknown amount of success the last attack had I wanted to take some time to figure stuff out before it's put back up. 
+We also discussed that we would focus on getting the server sorted out until Thursday when we would begin to build a timeline for the Beta release milestone.
