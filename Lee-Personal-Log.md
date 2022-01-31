@@ -1,3 +1,6 @@
+## **January 30, 2022**
+Met on Thursday. I really honed in on deployment with Nico and Camryn. Spent from 5-9:30 watching videos/walking through tutorials. Still remained unsuccessful by 9:30 so decided to take a break and revisit. Ended up deploying Friday successfully with the database but only temporarily. Tonight, the 30th, we realized that our server had been exploited which ultimately resulted in it crashing. Tonight we met as a team and to troubleshoot this issue I'm going to reach out to Professor Vidal, officers from the Cybersecurity club, and a previous cybersecurity professor for guidance.
+
 ## **January 23, 2022**
 Accidentally missed the Sunday meeting. Met on Thursday. I individually researched testing methods.  
 
