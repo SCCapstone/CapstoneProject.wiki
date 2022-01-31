@@ -70,6 +70,10 @@ We met briefly to discuss deployment issues that we are facing in our project an
 
 We reconvened to begin discussing the plan for the coming set of deadlines for the Spring semester. We talked about looking for help in redeploying the app and possibly taking advice from someone who has a lot more experience in this field. We also agreed to begin researching unit testing with Laravel and tossed around some ideas of where to begin our research.
 
-** Jan 23, 2022**
+**Jan 23, 2022**
 
 At this meeting, we discussed further where we could research unit testing and what exactly it is we should test in order to fulfill the first testing milestone. We also discussed the possibility of using Trello to better organize our task setting and objectives over the course of the coming semester.
+
+**Jan 30, 2022**
+
+We spent this entire meeting discussing our options in the wake of the attack that has been launched on our app. We poured everything we know and talked about people we could possibly reach out to in order to better understand the cybersecurity obstacles that we are facing. We also briefly confirmed that our unit and behavioral tests are functioning and committed to the repository with the correct tags. 
