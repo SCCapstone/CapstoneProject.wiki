@@ -1,3 +1,11 @@
+## **February 6, 2022**
+This week I have been working on figuring out how to use Google for sign-in and how to link the calendar. Additionally, after looking at what we wanted from this webapp, we decided as a group to change the chat page to a chore page. Having a chore list is something that would benefit a lot of roommates more than a discussion page since most roommates will already have groupchats. I will be focusing on the front end design of this page with Colin, while Nico will be helping with the backend of the page to link to the database. 
+
+## **January 30, 2022**
+Once we found out that there were some attacks launched on our server, we had to take it down and redeploy the website. 
+
+The majority of this week I spent working on deployment as we have not been too successful in this area. Nico, Lauren, and I met a few times throughout the week to get everything figured out. 
+
 ## **January 23, 2022**
 Reaching out to other teachers to find someone to help us work through deployment issues so we can do the testing milestone. Planning to meet with a teacher either Monday or Wednesday this coming week. 
 
