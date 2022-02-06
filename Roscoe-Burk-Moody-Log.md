@@ -77,3 +77,7 @@ At this meeting, we discussed further where we could research unit testing and w
 **Jan 30, 2022**
 
 We spent this entire meeting discussing our options in the wake of the attack that has been launched on our app. We poured everything we know and talked about people we could possibly reach out to in order to better understand the cybersecurity obstacles that we are facing. We also briefly confirmed that our unit and behavioral tests are functioning and committed to the repository with the correct tags. 
+
+**Feb 3, 2022**
+
+We met and spent this meeting making everyone could remotely log into the server using our SSH keys. We also discussed and planned out roles and objectives for the coming week leading up to the beta release milestone.
