@@ -55,3 +55,7 @@ We also discussed that we would focus on getting the server sorted out until Thu
 **February 3, 2022**
 
 We met in person. I walked everyone through getting connected to the server and completed the deployment. I also added everyone's public key into the server and created accounts for everyone that they could use to ssh into the server with without using the root account. After that we discussed and organized our schedule leading up to the second deployment milestone. We determined what everyone would do and that our focuses would start with getting user accounts and separate logins sorted first. I will be working on the database interactions side of the chores list while Camryn designs the graphical side of things.
+
+**February 6, 2022**
+
+Virtual meeting. We discussed everybody's progress today. We reaffirmed what everybody should be working on until our Thursday meeting in relation to implementing Google login and authentication. We are also all familiarizing ourselves with authentication and user sessions. As for today Colin volunteered to transcribe the beta release issues from our meeting notes into Github.
