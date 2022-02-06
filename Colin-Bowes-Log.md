@@ -1,3 +1,7 @@
+Nothing this week except entering Beta Release Milestone Issues.
+
+**_Edited: 2022-02-06 @ 18:17_**
+
 Created behavioral test using Selenium IDE.
 
 **_Edited: 2022-01-30 @ 17:57_**
