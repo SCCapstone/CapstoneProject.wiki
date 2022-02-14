@@ -1,3 +1,6 @@
+## **February 13, 2022**
+Still working through google sign in/up.
+
 ## **February 6, 2022**
 Met as a group on Sunday. Decided how to tackle our server issue. Nico got the server back up Wednesday and I met with my group on Thursday. I set up my account to access the server directly from my local and then we decided what needed to get done before our next meeting Thursday. The biggest thing was making sure users can correctly sign-in/up and stay authenticated while moving from page to page. This is assigned to me. I plan to integrate Google OAuth into the sign in/up page and then assign each user to their respective home with a randomly generated code. I will try and find a time to meet with Camryn on Sunday to see if she can help with any portion too.
 
