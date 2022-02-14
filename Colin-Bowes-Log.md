@@ -1,3 +1,7 @@
+Worked on rewriting styling to respond to different screen resolutions.
+
+**_Edited: 2022-02-14 @ 15:57_**
+
 Nothing this week except entering Beta Release Milestone Issues.
 
 **_Edited: 2022-02-06 @ 18:17_**
