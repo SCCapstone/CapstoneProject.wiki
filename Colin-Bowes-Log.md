@@ -1,3 +1,7 @@
+Continued working on rewriting HTML and CSS code befitting current project goals.
+
+**_Edited: 2022-02-20 @ 20:26_**
+
 Worked on rewriting styling to respond to different screen resolutions.
 
 **_Edited: 2022-02-14 @ 15:57_**
