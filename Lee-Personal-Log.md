@@ -1,3 +1,6 @@
+## **February 21, 2022**
+Figured out the google oauth and got it working and populating the database which is exciting. Next, I am working on collecting session tokens from google that will keep users from moving through the site if they're not logged in. 
+
 ## **February 13, 2022**
 Still working through google sign in/up.
 
