@@ -89,3 +89,6 @@ We met very briefly today to just reiterate what each of us is working on. We di
 **Feb 10, 2022**
 
 This meeting was rather lengthy and we mostly spent the time working on our own projects. Lauren and I spent the bulk of the time trying to connect our database with the Google authenticator and Colin worked on polishing some of the screen-size attributes in our CSS layouts.
+
+**Feb 20, 2022**
+For this meeting, we briefly met and touched base. We have now successfully managed to deploy our MySQL database and we are now working on establishing user views so that users can log in and view their own unique data.
