@@ -59,3 +59,11 @@ We met in person. I walked everyone through getting connected to the server and 
 **February 6, 2022**
 
 Virtual meeting. We discussed everybody's progress today. We reaffirmed what everybody should be working on until our Thursday meeting in relation to implementing Google login and authentication. We are also all familiarizing ourselves with authentication and user sessions. As for today Colin volunteered to transcribe the beta release issues from our meeting notes into Github.
+
+**February 18, 2022**
+
+Lauren and I worked to sort out successfully the google sign in. I set out to create a basic local user for testing purposes.
+
+**February 23, 2022**
+
+I completed a basic local sign-in. I merge the contact db with the users db. I've designed and established user sessions and data. We can now apply user data into all of our pages independently.
