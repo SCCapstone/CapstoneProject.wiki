@@ -1,4 +1,7 @@
-## **February 6, 2022**
+## **February 20, 2022**
+This week we worked on getting the login working and I worked on the design portion of the chore page. Nico will be helping with the database portion of this page.
+
+## **February 13, 2022**
 This week I worked on deleting the duplicate files I accidentally created and mapping out a chore page to use instead of the chat page. 
 
 ## **February 6, 2022**
