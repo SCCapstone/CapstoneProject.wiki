@@ -1,3 +1,7 @@
+Completed Shopping page integration with new household code system: page now displays shopping entries for other users within the same household. Also completed layout and styling overhaul of most pages.
+
+**_Edited: 2022-02-27 @ 18:23_**
+
 Continued working on rewriting HTML and CSS code befitting current project goals.
 
 **_Edited: 2022-02-20 @ 20:26_**
