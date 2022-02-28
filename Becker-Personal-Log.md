@@ -67,3 +67,11 @@ Lauren and I worked to sort out successfully the google sign in. I set out to cr
 **February 23, 2022**
 
 I completed a basic local sign-in. I merge the contact db with the users db. I've designed and established user sessions and data. We can now apply user data into all of our pages independently.
+
+**February 27, 2022**
+
+Server deployed. Chores page database calls and css connections built in collaboration with Camryn. Sign in and home page built by Lauren and fine tuned by me with database interactions. I had to remove some database calls across the website to get the server deployed and reverted back to a working state. Roscoe built the settings pages. I finished the contact page and reworked it so that it calls based on the users id and room num. I implemented these reworked calls across the site and helped Colin implement the new calls into the shopping page.
+
+**February 28, 2022**
+
+Server broke at roughly 11:50 or so. I worked on it until around 2:15 and from 8:00-10:50. It is now back up and deployed. The CSS across the pages is horrendously broken and I'm not sure why. The files on the server match those locally, yet they still don't function identically. Still working on it.
