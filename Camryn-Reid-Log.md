@@ -1,3 +1,6 @@
+## **February 27, 2022**
+I finished the design and table for the chores page. There was an issue with my commit to GitHub, so we had to roll it back and Nico helped to push it on his end. 
+
 ## **February 20, 2022**
 This week we worked on getting the login working and I worked on the design portion of the chore page. Nico will be helping with the database portion of this page.
 
