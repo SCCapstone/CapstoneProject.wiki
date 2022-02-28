@@ -1,3 +1,6 @@
+## **February 27, 2022**
+Worked to finalize OAuth and make sure it works properly without bugs. Worked with Roscoe to display parts of DB on home-page. Worked with Nico to make sessions and not allow users to manually route to certain pages. 
+
 ## **February 21, 2022**
 Figured out the google oauth and got it working and populating the database which is exciting. Next, I am working on collecting session tokens from google that will keep users from moving through the site if they're not logged in. 
 
