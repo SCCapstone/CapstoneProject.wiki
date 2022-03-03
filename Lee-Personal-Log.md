@@ -1,3 +1,6 @@
+## **March 6, 2022**
+Met on Sunday to finalize our Beta Release. Met on Thursday to talk about RC1 milestone. I need to move the Google Sign In Button to the middle of the Sign In box and make it clear that that is the only place to properly sign in. I also need to help Nico with the server and get the Alerts to pull only a few chores rather than all the chores. 
+
 ## **February 27, 2022**
 Worked to finalize OAuth and make sure it works properly without bugs. Worked with Roscoe to display parts of DB on home-page. Worked with Nico to make sessions and not allow users to manually route to certain pages. 
 
