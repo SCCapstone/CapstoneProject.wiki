@@ -1,3 +1,7 @@
+Nothing the week of 28 February.
+
+**_Edited: 2022-03-08 @ 22:37_**
+
 Completed Shopping page integration with new household code system: page now displays shopping entries for other users within the same household. Also completed layout and styling overhaul of most pages.
 
 **_Edited: 2022-02-27 @ 18:23_**
