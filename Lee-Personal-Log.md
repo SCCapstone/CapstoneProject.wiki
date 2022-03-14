@@ -1,3 +1,6 @@
+## **March 13, 2022**
+Break.
+
 ## **March 6, 2022**
 Met on Sunday to finalize our Beta Release. Met on Thursday to talk about RC1 milestone. I need to move the Google Sign In Button to the middle of the Sign In box and make it clear that that is the only place to properly sign in. I also need to help Nico with the server and get the Alerts to pull only a few chores rather than all the chores. 
 
