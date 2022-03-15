@@ -1,3 +1,9 @@
+## **March 13, 2022**
+This week our group worked on their individual pages. I have been working on making the chores list have a delete function and let the table be larger than 10 rows. Additionally, I am adding instructions for how to link their calendars. 
+
+## **March 6, 2022**
+This week I started to change the chores page design. I am working on having a drop-down menu to assign the person to the chore and assign a location. 
+
 ## **February 27, 2022**
 I finished the design and table for the chores page. There was an issue with my commit to GitHub, so we had to roll it back and Nico helped to push it on his end. 
 
