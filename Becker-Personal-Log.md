@@ -75,3 +75,7 @@ Server deployed. Chores page database calls and css connections built in collabo
 **February 28, 2022**
 
 Server broke at roughly 11:50 or so. I worked on it until around 2:15 and from 8:00-10:50. It is now back up and deployed. The CSS across the pages is horrendously broken and I'm not sure why. The files on the server match those locally, yet they still don't function identically. Still working on it.
+
+**March 17, 2022**
+
+The new server has been created and deployed. The old broken server may now be retired once we've moved the google sign in authorization to the new url and the domain name to the new IP. We will be meeting later today to discuss the recently approved RC1 release issues. Most of these issues are relatively minor changes. The chores and shopping list will be changed to a list of items that the user may grow or shrink to the desired size. This will take care of the undersized previous list. I still haven't figured out why the contact page didn't work in the scenario that Prof. Vidal had described as I've yet to succeed in replicating the issue. 
