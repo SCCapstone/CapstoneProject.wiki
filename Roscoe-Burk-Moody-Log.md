@@ -92,3 +92,27 @@ This meeting was rather lengthy and we mostly spent the time working on our own 
 
 **Feb 20, 2022**
 For this meeting, we briefly met and touched base. We have now successfully managed to deploy our MySQL database and we are now working on establishing user views so that users can log in and view their own unique data.
+
+**Feb 24, 2022**
+We spent this week continuing on our previously assigned tasks and decided to use an Auth method in order to return unique user info on our webpage
+
+**Feb 27, 2022**
+We used the time before this meeting to completely implement the Auth schema in each page of our webapp and complete out unique user view functionality.
+
+**Mar 3, 2022**
+We decided at this meeting that organizing meetings over Spring break would be too logistically difficult. We determined what tasks we would each be working on and went our separate ways.
+
+**Mar 6, 2022**
+NO MEETING, SPRING BREAK
+
+**MAR 10, 2022**
+NO MEETING, SPRING BREAK
+
+**MAR 13, 2022**
+At this meeting, we doublechecked the upcoming milestone dates and went over the server issues we were currently experiencing.
+
+**MAR 17, 2022**
+At this meeting, we determined the individual goals everyone had to complete by the following Sunday and discussed some issues with our imported Google calendar and the dropdown menu
+
+**MAR 20, 2022**
+We briefly touched base and determined how close we were to fulfilling each goal. We agreed to set our future series of goals at the next meeting.
