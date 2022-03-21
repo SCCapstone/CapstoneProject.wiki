@@ -1,3 +1,7 @@
+Redesigned and rewrote authentication page.
+
+**_Edited: 2022-03-21 @ 19:58_**
+
 Nothing the week of 7 March.
 
 **_Edited: 2022-03-15 @ 11:48_**
