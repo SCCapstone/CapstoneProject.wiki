@@ -1,3 +1,6 @@
+## **March 20, 2022**
+Worked on issues for RC1. Met as a group and decided what we would work on for Sunday. My task was to move the Google sign-in button. Will continue to work through log in page aesthetics this week for Thursday.
+
 ## **March 13, 2022**
 Break.
 
