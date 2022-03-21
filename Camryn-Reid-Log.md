@@ -1,3 +1,6 @@
+## **March 20, 2022**
+This week I continued to work on the calendar pages instructions and the drop-down selection for the chores and grocery pages. I am working on the design currently. 
+
 ## **March 13, 2022**
 This week our group worked on their individual pages. I have been working on making the chores list have a delete function and let the table be larger than 10 rows. Additionally, I am adding instructions for how to link their calendars. 
 
