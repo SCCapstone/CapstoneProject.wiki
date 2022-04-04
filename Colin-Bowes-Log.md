@@ -1,3 +1,7 @@
+Cleaned up repository and code; fixed formatting of code.
+
+**_Edited: 2022-04-03 @ 20:52_**
+
 Redesigned and rewrote authentication page.
 
 **_Edited: 2022-03-21 @ 19:58_**
