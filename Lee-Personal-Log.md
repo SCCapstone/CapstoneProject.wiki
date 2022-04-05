@@ -1,3 +1,6 @@
+## **April 3rd, 2022**
+Met with the team on Sunday and Thursday. I helped Camryn on her chores page. Made the assignee option as a dropdown to prevent any typos from users.
+
 ## **March 27, 2022**
 Did not do too much this week. Met team at both meetings.
 
