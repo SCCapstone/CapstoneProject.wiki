@@ -1,3 +1,12 @@
+## **April 10, 2022**
+I began looking at the other groups project for testing. 
+
+## **April 3, 2022**
+I worked on debugging and finalizing the design with Nico. Everytime I pushed, duplicate files were added so Nico pulled from my updates and pushed to main for me (so main wouldn't have duplicates). 
+
+## **March 27, 2022**
+This week I got a new computer and spent a good amount of the week trying to get the project set up on my new computer correctly. I also worked on testing the instructions with other people to see if they were easy to navigate. 
+
 ## **March 20, 2022**
 This week I continued to work on the calendar pages instructions and the drop-down selection for the chores and grocery pages. I am working on the design currently. 
 
