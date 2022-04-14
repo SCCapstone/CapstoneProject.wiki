@@ -116,3 +116,17 @@ At this meeting, we determined the individual goals everyone had to complete by 
 
 **MAR 20, 2022**
 We briefly touched base and determined how close we were to fulfilling each goal. We agreed to set our future series of goals at the next meeting.
+
+**MAR 24, 2022**
+We spent this meeting tackling a new set of server issues that came about from a recent migration and we once again went over the goals we needed to have completed by the upcoming milestone.
+
+**MAR 27, 2022**
+This meeting was just a brief checkup in which we searched for bugs and made sure that we were completing our tasks.
+
+**MAR 31, 2022**
+I was not able to attend this meeting due to family issues.
+
+**APR 3, 2022**
+We mostly just spent this meeting searching for bugs after accomplishing the last of our final tasks.
+
+**APR 7, 2022**
