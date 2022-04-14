@@ -105,28 +105,32 @@ We decided at this meeting that organizing meetings over Spring break would be t
 **Mar 6, 2022**
 NO MEETING, SPRING BREAK
 
-**MAR 10, 2022**
+**Mar 10, 2022**
 NO MEETING, SPRING BREAK
 
-**MAR 13, 2022**
+**Mar 13, 2022**
 At this meeting, we doublechecked the upcoming milestone dates and went over the server issues we were currently experiencing.
 
-**MAR 17, 2022**
+**Mar 17, 2022**
 At this meeting, we determined the individual goals everyone had to complete by the following Sunday and discussed some issues with our imported Google calendar and the dropdown menu
 
-**MAR 20, 2022**
+**Mar 20, 2022**
 We briefly touched base and determined how close we were to fulfilling each goal. We agreed to set our future series of goals at the next meeting.
 
-**MAR 24, 2022**
+**Mar 24, 2022**
 We spent this meeting tackling a new set of server issues that came about from a recent migration and we once again went over the goals we needed to have completed by the upcoming milestone.
 
-**MAR 27, 2022**
+**Mar 27, 2022**
 This meeting was just a brief checkup in which we searched for bugs and made sure that we were completing our tasks.
 
-**MAR 31, 2022**
+**Mar 31, 2022**
 I was not able to attend this meeting due to family issues.
 
-**APR 3, 2022**
+**Apr 3, 2022**
 We mostly just spent this meeting searching for bugs after accomplishing the last of our final tasks.
 
-**APR 7, 2022**
+**Apr 7, 2022**
+After receiving a bunch of issue notifications, we found that a number of the pages were broken due to outdated migrations and spent this meeting rectifying the problem.
+
+**Apr 10, 2022**
+We found that one of the settings fields was crashing the page upon a redirect and spent this meeting searching the webroutes for the root of the problem.
