@@ -134,3 +134,6 @@ After receiving a bunch of issue notifications, we found that a number of the pa
 
 **Apr 10, 2022**
 We found that one of the settings fields was crashing the page upon a redirect and spent this meeting searching the webroutes for the root of the problem.
+
+**Apr 14, 2022**
+We spent this meeting going through all the new issues posed in the peer review milestone and planning which changes to make first.
