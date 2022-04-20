@@ -1,3 +1,6 @@
+## **April 24th, 2022**
+Met with Camryn and Roscoe Wednesday at 2:10 to work on the website for the Final Demo Video.
+
 ## **April 17th, 2022**
 Tested cola-web's site and added bugs found to their issues. 
 
