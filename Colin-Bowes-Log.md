@@ -1,3 +1,7 @@
+Filmed demo video and worked on resolving issues from QA.
+
+**_Edited: 2022-04-24 @ 18:56_**
+
 Tested [Cola-web](https://www.github.com/SCCapstone/Cola-web)'s project for QA milestone.
 
 **_Edited: 2022-04-17 @ 18:23_**
