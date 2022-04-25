@@ -133,7 +133,16 @@ We mostly just spent this meeting searching for bugs after accomplishing the las
 After receiving a bunch of issue notifications, we found that a number of the pages were broken due to outdated migrations and spent this meeting rectifying the problem.
 
 **Apr 10, 2022**
-We found that one of the settings fields was crashing the page upon a redirect and spent this meeting searching the webroutes for the root of the problem.
+We found that one of the settings fields was crashing the page upon a redirect and spent this meeting searching the routes for the root of the problem.
 
 **Apr 14, 2022**
 We spent this meeting going through all the new issues posed in the peer review milestone and planning which changes to make first.
+
+**Apr 17, 2022**
+We briefly met to discuss how we would divide the work for the demo website. We also began brainstorming how to structure our final demo video.
+
+**Apr 21, 2022**
+We met for a few hours to begin working on our demo website. We spent the meeting creating the basic structure, and agreed how we would divide the styling work before we adjourned.
+
+**Apr 24, 2022**
+We met for a few hours to write the script for our demo video. We then went through and recorded each part of our final demo as a group.
