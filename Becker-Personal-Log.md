@@ -83,3 +83,7 @@ The new server has been created and deployed. The old broken server may now be r
 **April 3, 2022**
 
 Finished all issues in the project. Over the last week I figured out how to dynamically create, read, and store data for the chores and shopping table. Both tables now dynamically generate the tables that fill them with a value from the database. I successfully pulled the project onto the server after I'd finished the last modifications. I helped Camryn safely upload her portion of the project since her files had become corrupted in some way. 
+
+**April 4, 2022**
+
+I fixed all of the bugs that had popped up. I set the urgency box to dropdowns. I fixed the bug where the dropdowns would wipe when a new one was added. I fixed the add/remove rows bug. I attempted to fix the login bug, but failed. Hopefully that bug is just a server side caching issue because I don't run into it often, but it happens occasionally. The final video was recorded yesterday and we're in the process of editing it down and formatting it.
