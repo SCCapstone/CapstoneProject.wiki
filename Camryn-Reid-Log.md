@@ -1,3 +1,9 @@
+## **April 24, 2022**
+I designed the website that will be used to show off the project. I worked with Roscoe and Lauren to make that GitHub page. I also edited the demo video to put everyone's pieces together. 
+
+## **April 17, 2022**
+I worked on testing the other groups project and began debugging based on the feedback our group was given. 
+
 ## **April 10, 2022**
 I began looking at the other groups project for testing. 
 
