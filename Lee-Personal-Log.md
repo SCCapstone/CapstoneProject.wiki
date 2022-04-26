@@ -1,5 +1,5 @@
 ## **April 24th, 2022**
-Met with Camryn and Roscoe Wednesday at 2:10 to work on the website for the Final Demo Video.
+Met with Camryn and Roscoe Wednesday at 2:10 to work on the website for the Final Demo Video. Met with the group on Thursday to finalize and strategize for the weekend with the upcoming due date. Met with the group in person Sunday. I recorded the use-case/why the app is important/how issues would be solved without housemates. The very last thing I did was embed our Youtube video into our website page. 
 
 ## **April 17th, 2022**
 Tested cola-web's site and added bugs found to their issues. 
